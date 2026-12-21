@@ -530,32 +530,35 @@ button { font-family: inherit; cursor: pointer; }
    ========================================================================== */
 .ribbons-wrap {
   position: relative;
-  padding: 28px 0;
+  padding: 0;
+  margin: 0;
   overflow: hidden;
   background: var(--cream);
 }
 
 .ribbon {
-  width: 108%;
-  margin-left: -4%;
-  padding: 13px 0;
+  width: 100%;
+  margin: 0;
+  padding: 14px 0;
   border-top: var(--border);
   border-bottom: var(--border);
   overflow: hidden;
   white-space: nowrap;
+  transform: none;
 }
 .ribbon-gold {
   background: var(--gold);
   color: var(--jungle);
-  transform: rotate(-1.5deg);
+  transform: none;
   position: relative;
   z-index: 2;
 }
 .ribbon-red {
   background: var(--jungle);
   color: var(--cream);
-  transform: rotate(1.5deg);
-  margin-top: -6px;
+  transform: none;
+  margin-top: 0;
+  border-top: none;
   position: relative;
   z-index: 1;
 }
