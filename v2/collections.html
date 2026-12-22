@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop All Snacks — Tropical Madness Ecuadorian Plantain &amp; Root Chips</title>
+  <meta name="description" content="Shop all Tropical Madness plantain chips, 12 oz dipper strips, boniato &amp; malanga root chips, variety boxes, and 26 oz Mega Jars." />
+  <link rel="icon" type="image/png" href="assets/tm-mascot-badge.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div class="top-strip">
+    FACTORY-DIRECT FROM EL CARMEN, ECUADOR &nbsp;·&nbsp; FREE US SHIPPING OVER $35 &nbsp;·&nbsp; 0g TRANS FAT &amp; GLUTEN FREE
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-lockup" href="index.html" aria-label="Tropical Madness Home">
+        <img src="assets/tm-logo-transparent.png" alt="Tropical Madness Logo" />
+      </a>
+      <nav class="nav-links store-nav-links" aria-label="Primary">
+        <a class="nav-link" href="index.html" data-nav-key="home">Home</a>
+        <a class="nav-link active" href="collections.html" data-nav-key="all">Shop All</a>
+        <a class="nav-link" href="collections.html?category=plantain" data-nav-key="plantain">Plantain Chips</a>
+        <a class="nav-link" href="collections.html?category=root" data-nav-key="root">Root Chips</a>
+        <a class="nav-link" href="collections.html?category=variety" data-nav-key="variety">Variety Packs</a>
+        <a class="nav-link" href="story.html" data-nav-key="story">Our Story</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" type="button" data-open-cart aria-label="Open Crunch Box cart">
+          <img src="assets/tm-mascot-badge.png" alt="" aria-hidden="true" />
+          <span class="cart-label">Crunch Box</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="mobile-menu-btn" type="button" data-mobile-menu aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation">
+      <a class="nav-link" href="index.html" data-nav-key="home">Home</a>
+        <a class="nav-link active" href="collections.html" data-nav-key="all">Shop All</a>
+        <a class="nav-link" href="collections.html?category=plantain" data-nav-key="plantain">Plantain Chips</a>
+        <a class="nav-link" href="collections.html?category=root" data-nav-key="root">Root Chips</a>
+        <a class="nav-link" href="collections.html?category=variety" data-nav-key="variety">Variety Packs</a>
+        <a class="nav-link" href="story.html" data-nav-key="story">Our Story</a>
+    </nav>
+  </header>
+
+  <section class="page-hero-band">
+    <div class="container">
+      <div class="page-hero-grid">
+        <div>
+          <span class="eyebrow" style="background:var(--gold);color:var(--jungle);">El Carmen Harvest · Full Lineup</span>
+          <h1 class="display-xl" id="collection-heading" style="color:var(--white);margin-top:14px;">Shop All Tropical Crunch.</h1>
+          <p id="collection-sub" style="font-size:17px;color:rgba(250,245,234,0.88);max-width:54ch;margin:14px 0 0;">
+            Kettle-crisped green &amp; sweet plantain chips, lengthwise dipper strips, artisan root chips, and resealable 26 oz Mega Jars. Subscribe &amp; Save 15% on any pack.
+          </p>
+        </div>
+        <div class="page-hero-visual">
+          <img src="assets/variety-four-flavors.jpg" alt="Tropical Madness Full Flavor Lineup" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div class="filter-pills" role="tablist" aria-label="Filter by category">
+          <button type="button" class="filter-pill active" data-cat-filter="all">All Snacks (10)</button>
+          <button type="button" class="filter-pill" data-cat-filter="bestsellers">Best Sellers</button>
+          <button type="button" class="filter-pill" data-cat-filter="plantain">Plantain Chips</button>
+          <button type="button" class="filter-pill" data-cat-filter="root">Root Chips</button>
+          <button type="button" class="filter-pill" data-cat-filter="variety">Variety Packs &amp; Jars</button>
+        </div>
+        <div class="toolbar-right">
+          <div class="sub-toggle-wrap" role="group" aria-label="Purchase frequency" style="padding:3px;">
+            <button type="button" class="sub-btn active" data-sub-mode="sub" style="padding:7px 13px;font-size:12.5px;">Subscribe -15%</button>
+            <button type="button" class="sub-btn" data-sub-mode="once" style="padding:7px 13px;font-size:12.5px;">One-Time</button>
+          </div>
+          <select id="catalog-sort" class="sort-select" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:10px;">
+        <span class="mono" id="catalog-count" style="font-size:12.5px;font-weight:700;color:var(--ink-soft);">SHOWING 10 PRODUCTS</span>
+        <a href="index.html#build-box" class="mono" style="font-size:12.5px;font-weight:700;color:var(--jungle);text-decoration:underline;">Build a Custom 6 or 12-Bag Box →</a>
+      </div>
+
+      <div class="grid-4" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-cream-deep" style="border-top:var(--border);padding:52px 0;">
+    <div class="container">
+      <div class="grid-3">
+        <div class="review-card" style="text-align:center;">
+          <div class="mono" style="color:var(--red);font-weight:700;font-size:12px;">01 · FREE US SHIPPING</div>
+          <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">Free Shipping Over $35</h3>
+          <p style="margin:0;font-size:14px;color:var(--ink-soft);">Packed fresh and shipped fast straight to your kitchen door.</p>
+        </div>
+        <div class="review-card" style="text-align:center;">
+          <div class="mono" style="color:var(--jungle-soft);font-weight:700;font-size:12px;">02 · SUBSCRIBE &amp; SAVE</div>
+          <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">15% Off Auto-Delivery</h3>
+          <p style="margin:0;font-size:14px;color:var(--ink-soft);">Skip, swap flavors, or cancel anytime with zero hassle.</p>
+        </div>
+        <div class="review-card" style="text-align:center;">
+          <div class="mono" style="color:var(--orange);font-weight:700;font-size:12px;">03 · CLEAN INGREDIENTS</div>
+          <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">0g Trans Fat · Gluten Free</h3>
+          <p style="margin:0;font-size:14px;color:var(--ink-soft);">Real Ecuadorian plantains &amp; roots with zero artificial fillers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="assets/tm-logo-transparent.png" alt="Tropical Madness" />
+          <p style="color:rgba(250,245,234,0.82);max-width:40ch;font-size:14.5px;margin:0;">
+            Family-grown Ecuadorian plantain chips, strips &amp; tropical root chips crafted directly in El Carmen, Manabí. Zero trans fat. Gluten free. Certified Madness.
+          </p>
+        </div>
+        <div>
+          <div class="mono" style="color:var(--gold);font-size:12px;font-weight:700;margin-bottom:12px;">SHOP THE CRUNCH</div>
+          <div style="display:flex;flex-direction:column;gap:8px;font-size:14.5px;">
+            <a href="collections.html">Shop All Snacks</a>
+            <a href="collections.html?category=plantain">Plantain Chips &amp; Strips</a>
+            <a href="collections.html?category=root">Tropical Root Chips</a>
+            <a href="collections.html?category=variety">Variety Boxes &amp; 26 oz Mega Jars</a>
+            <a href="story.html">Our Ecuadorian Story</a>
+          </div>
+        </div>
+        <div>
+          <div class="mono" style="color:var(--gold);font-size:12px;font-weight:700;margin-bottom:12px;">FROM EL CARMEN TO YOUR DOOR</div>
+          <p style="font-size:14px;color:rgba(250,245,234,0.82);margin:0 0 12px;">
+            Crafted by Rutasur S.A.<br/>El Carmen, Manabí, Ecuador<br/>Fresh US Shipping · Free Over $35
+          </p>
+          <a href="collections.html?category=bestsellers" class="mono" style="font-size:12px;color:var(--gold);text-decoration:underline;">Shop Best Sellers →</a>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:12.5px;color:rgba(250,245,234,0.68);">
+        <span>© 2026 Tropical Madness Snacks, Inc. All rights reserved.</span>
+        <span class="mono">0g TRANS FAT · GLUTEN FREE · NON-GMO PLANTAINS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent Slide-Out Crunch Box Cart Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Crunch Box Shopping Cart">
+    <div class="drawer-head">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="assets/tm-mascot-badge.png" alt="" style="height:34px;width:auto;" />
+        <div>
+          <div style="font-family:var(--font-display);font-weight:800;font-size:18px;">Your Crunch Box</div>
+          <div class="mono" style="font-size:11px;color:var(--gold);">FACTORY-DIRECT ECUADOR</div>
+        </div>
+      </div>
+      <button type="button" data-close-cart aria-label="Close cart" style="background:none;border:none;color:var(--cream);font-size:22px;font-weight:800;">✕</button>
+    </div>
+    <div style="padding:12px 22px;background:var(--cream-deep);border-bottom:var(--border);">
+      <div id="cart-shipping-msg" style="font-size:12.5px;font-weight:700;margin-bottom:6px;">Add $35.00 more to unlock FREE US shipping.</div>
+      <div style="height:8px;background:#dfd5be;border-radius:999px;overflow:hidden;border:1px solid var(--jungle);">
+        <div id="cart-shipping-bar" style="height:100%;width:0%;background:var(--jungle);transition:width 0.3s ease;"></div>
+      </div>
+    </div>
+    <div class="drawer-body" id="cart-items"></div>
+    <div class="drawer-foot">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <span style="font-weight:700;">Estimated Subtotal</span>
+        <span id="cart-subtotal" style="font-family:var(--font-display);font-size:24px;font-weight:800;">$0.00</span>
+      </div>
+      <button type="button" id="cart-checkout-btn" class="btn btn-gold" style="width:100%;">Checkout Crunch Box →</button>
+    </div>
+  </aside>
+
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const HEADINGS = {
+        all: { title: "Shop All Tropical Crunch.", sub: "Kettle-crisped green & sweet plantain chips, lengthwise dipper strips, artisan root chips, and resealable 26 oz Mega Jars." },
+        bestsellers: { title: "Best-Selling Crunch.", sub: "Our most-ordered boxes, countertop Mega Jars, and fan-favorite Ecuadorian flavors." },
+        plantain: { title: "Ecuadorian Plantain Chips & Strips.", sub: "Hand-harvested in El Carmen, Manabí and kettle-cooked in small batches for unstoppable snap." },
+        root: { title: "Artisan Tropical Root Chips.", sub: "Delicately crisp Boniato and Malanga root chips — naturally grain-free, gluten-free, and lightly sea salted." },
+        variety: { title: "Variety Boxes & 26 oz Mega Jars.", sub: "Stock the pantry or taste all four signature flavors in one vibrant box." }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      let activeCat = params.get("category") || "all";
+      if (!HEADINGS[activeCat]) activeCat = "all";
+      let sortMode = "featured";
+
+      const gridEl = document.getElementById("catalog-grid");
+      const countEl = document.getElementById("catalog-count");
+      const headingEl = document.getElementById("collection-heading");
+      const subEl = document.getElementById("collection-sub");
+      const sortEl = document.getElementById("catalog-sort");
+
+      function updateNavHighlight() {
+        document.querySelectorAll("[data-nav-key]").forEach(function (a) {
+          const k = a.dataset.navKey;
+          const match = (activeCat === "plantain" && k === "plantain") ||
+                        (activeCat === "root" && k === "root") ||
+                        (activeCat === "variety" && k === "variety") ||
+                        ((activeCat === "all" || activeCat === "bestsellers") && k === "all");
+          a.classList.toggle("active", match);
+        });
+      }
+
+      function renderGrid() {
+        let items = window.TMCatalog.getByCategory(activeCat);
+        if (sortMode === "price-asc") items.sort(function (a, b) { return a.basePrice - b.basePrice; });
+        else if (sortMode === "price-desc") items.sort(function (a, b) { return b.basePrice - a.basePrice; });
+        else if (sortMode === "rating") items.sort(function (a, b) { return b.rating - a.rating || b.reviewCount - a.reviewCount; });
+        else items.sort(function (a, b) { return a.featuredRank - b.featuredRank; });
+
+        headingEl.textContent = HEADINGS[activeCat].title;
+        subEl.textContent = HEADINGS[activeCat].sub;
+        countEl.textContent = "SHOWING " + items.length + " PRODUCT" + (items.length === 1 ? "" : "S");
+
+        document.querySelectorAll("[data-cat-filter]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.dataset.catFilter === activeCat);
+        });
+        updateNavHighlight();
+
+        const isSub = window.TMStore.isSubscribeMode();
+        gridEl.innerHTML = items.map(function (p) {
+          const eff = window.TMStore.effectivePrice(p.basePrice);
+          return '<article class="card" style="--card-accent:' + p.accent + ';">' +
+            '<div class="card-accent-bar"></div>' +
+            '<a class="product-card-link" href="product.html?slug=' + p.slug + '">' +
+              '<div class="product-img-wrap">' +
+                '<span class="product-badge" style="' + p.badgeStyle + '">' + p.badge + '</span>' +
+                '<img src="' + p.img + '" alt="' + p.name + '" />' +
+              '</div>' +
+            '</a>' +
+            '<div class="product-body">' +
+              '<div class="star-row"><span class="stars">★★★★★</span><span>' + p.rating.toFixed(1) + ' (' + p.reviewCount + ')</span></div>' +
+              '<a href="product.html?slug=' + p.slug + '"><h3 style="font-family:var(--font-display);font-size:19.5px;margin:0;line-height:1.2;">' + p.name + '</h3></a>' +
+              '<p style="margin:0;font-size:13.5px;color:var(--ink-soft);">' + p.tagline + '</p>' +
+              '<div class="mono" style="font-size:11px;color:var(--jungle-soft);font-weight:700;">' + p.unitSize + '</div>' +
+              '<div class="price-row">' +
+                '<span class="price-main" data-price-base="' + p.basePrice.toFixed(2) + '">$' + eff.toFixed(2) + '</span>' +
+                '<span class="price-strike" data-price-strike style="display:' + (isSub ? "inline" : "none") + ';">$' + p.basePrice.toFixed(2) + '</span>' +
+              '</div>' +
+              '<div class="product-card-actions">' +
+                '<button type="button" class="btn btn-gold" style="padding:10px 14px;font-size:13.5px;" data-add-product="' + p.slug + '">Quick Add</button>' +
+                '<a href="product.html?slug=' + p.slug + '" class="btn-outline-sm">Details</a>' +
+              '</div>' +
+            '</div>' +
+          '</article>';
+        }).join("");
+      }
+
+      document.querySelectorAll("[data-cat-filter]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeCat = btn.dataset.catFilter;
+          const url = activeCat === "all" ? "collections.html" : "collections.html?category=" + activeCat;
+          window.history.replaceState({}, "", url);
+          renderGrid();
+        });
+      });
+
+      sortEl.addEventListener("change", function () {
+        sortMode = sortEl.value;
+        renderGrid();
+      });
+
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>

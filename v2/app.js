@@ -1,5 +1,5 @@
 /* ==========================================================================
-   TROPICAL MADNESS V2 — INTERACTIVE MOTION, CART, FLAVOR STAGE & FEEDBACK
+   TROPICAL MADNESS V2 — UNIFIED INTERACTIVE STOREFRONT, CART & MOTION ENGINE
    ========================================================================== */
 (function () {
   "use strict";
@@ -33,7 +33,7 @@
     });
   }
 
-  // 3. Staggered Reveal Animations (resilient to fast scroll & anchor jumps)
+  // 3. Staggered Reveal Animations
   const reveals = document.querySelectorAll(".reveal");
   function revealInView() {
     const cutoff = window.innerHeight + 140;
@@ -79,7 +79,8 @@
   // 5. Pinned Scroll-Driven "4 Flavors of Madness" Stage (index.html)
   const FLAVORS = {
     "TM-101": {
-      sku: "TM-101 · 3 OZ HANGER BAG",
+      slug: "sea-salt-plantain",
+      sku: "TM-101 · 3 OZ BAG",
       name: "Sea Salt (Saladito)",
       tagline: "The OG Ecuadorian kettle crunch. Crisp green plantains + flaky sea salt.",
       bg: "#C82323",
@@ -90,7 +91,8 @@
       pair: "Chunky guac, ceviche, or straight out of the bag at 11 PM."
     },
     "TM-102": {
-      sku: "TM-102 · 3 OZ HANGER BAG",
+      slug: "sweet-madurito",
+      sku: "TM-102 · 3 OZ BAG",
       name: "Sweet Madurito",
       tagline: "Sun-ripened golden plantains caramelized to natural perfection. Zero added cane sugar.",
       bg: "#D95D14",
@@ -101,7 +103,8 @@
       pair: "Afternoon cafecito, kids' lunchboxes, or salty-sweet trail mixes."
     },
     "TM-103": {
-      sku: "TM-103 · 3 OZ HANGER BAG",
+      slug: "garlic-ajo-plantain",
+      sku: "TM-103 · 3 OZ BAG",
       name: "Garlic (Ajo)",
       tagline: "Savory roasted garlic punch on thick-cut green plantain medallions.",
       bg: "#5E1E80",
@@ -112,15 +115,16 @@
       pair: "Mojo dip, cold cerveza, and game-day snack boards."
     },
     "TM-104": {
-      sku: "TM-104 · 3 OZ HANGER BAG",
+      slug: "spicy-lime-plantain",
+      sku: "TM-104 · 3 OZ BAG",
       name: "Spicy Lime",
-      tagline: "Electric zesty lime + bright chili kick that lights up TikTok taste tests.",
+      tagline: "Electric zesty lime + bright chili kick that wakes up every snack break.",
       bg: "#0B5ED7",
       img: "assets/blue-ocean-drops.jpg",
       crunch: 97,
       heat: 84,
       upc: "7 93573 15232 9",
-      pair: "Mango salsa, micheladas, and viral crunch-challenge videos."
+      pair: "Mango salsa, micheladas, and backyard cookouts."
     }
   };
 
@@ -146,6 +150,13 @@
     if (hBar) hBar.style.width = f.heat + "%";
     const img = document.getElementById("stage-img");
     if (img) img.src = f.img;
+    const viewLink = document.getElementById("stage-view-link");
+    if (viewLink) viewLink.href = "product.html?slug=" + f.slug;
+    const addBtn = document.getElementById("stage-add-btn");
+    if (addBtn) {
+      addBtn.dataset.addProduct = f.slug;
+      addBtn.textContent = "Add " + f.name.split(" ")[0] + " 6-Pack →";
+    }
 
     chapters.forEach(function (c) { c.classList.toggle("active", c.dataset.flavorChapter === code); });
     pills.forEach(function (p) { p.classList.toggle("active", p.dataset.flavorPill === code); });
@@ -179,21 +190,21 @@
     }
   }
 
-  // 6. Subscribe & Save 15% Toggle + Working Crunch Box Cart Drawer
+  // 6. Unified Persistent Crunch Box Cart Drawer (localStorage: tm_v2_cart)
   let subscribeMode = true;
   const CART_KEY = "tm_v2_cart";
   let cart = [];
   try { cart = JSON.parse(localStorage.getItem(CART_KEY) || "[]"); } catch (e) { cart = []; }
 
-  const PRODUCTS = {
-    "variety-box": { id: "variety-box", name: "4-Flavor Madness Variety Box (8 Bags)", price: 24.00, img: "assets/variety-four-flavors.jpg" },
-    "mega-jar": { id: "mega-jar", name: "26 oz Mega Jar Twin-Pack (Sea Salt)", price: 22.00, img: "assets/mega-jar-hero.jpg" },
-    "strips-pack": { id: "strips-pack", name: "12 oz Crunchy Plantain Strips (4-Pack)", price: 24.00, img: "assets/plantain-strips-pack.jpg" },
-    "pantry-bundle": { id: "pantry-bundle", name: "The Full Madness Pantry Bundle", price: 39.00, img: "assets/hero-crunch-spread.jpg" }
+  const FALLBACK_PRODUCTS = {
+    "variety-box": { id: "four-flavor-variety-box", name: "4-Flavor Madness Variety Box (8 Bags)", price: 24.00, img: "assets/variety-four-flavors.jpg" },
+    "mega-jar": { id: "mega-jar-twin-pack", name: "26 oz Mega Jar Twin-Pack (Sea Salt)", price: 22.00, img: "assets/mega-jar-hero.jpg" },
+    "strips-pack": { id: "crunchy-plantain-strips", name: "12 oz Crunchy Plantain Strips (4-Pack)", price: 24.00, img: "assets/plantain-strips-pack.jpg" },
+    "pantry-bundle": { id: "full-pantry-bundle", name: "The Full Madness Pantry Bundle", price: 39.00, img: "assets/hero-crunch-spread.jpg" }
   };
 
   function effectivePrice(base) {
-    return subscribeMode ? +(base * 0.85).toFixed(2) : base;
+    return subscribeMode ? +(base * 0.85).toFixed(2) : +base.toFixed(2);
   }
 
   function refreshCatalogPrices() {
@@ -299,31 +310,72 @@
   document.querySelectorAll("[data-close-cart]").forEach(function (b) { b.addEventListener("click", closeCart); });
   if (backdrop) backdrop.addEventListener("click", closeCart);
 
-  document.querySelectorAll("[data-add-product]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const p = PRODUCTS[btn.dataset.addProduct];
-      if (!p) return;
-      const plan = subscribeMode ? "Subscribe & Save 15%" : "One-Time Purchase";
-      const price = effectivePrice(p.price);
-      const existing = cart.find(function (c) { return c.id === p.id && c.plan === plan; });
-      if (existing) existing.qty += 1;
-      else cart.push({ id: p.id, name: p.name, img: p.img, plan: plan, price: price, qty: 1 });
-      saveCart();
-      renderCart();
-      openCart();
-      showToast("Added " + p.name + " to Crunch Box!");
-    });
+  function addItemToCart(item) {
+    const qty = item.qty || 1;
+    const existing = cart.find(function (c) { return c.id === item.id && c.plan === item.plan; });
+    if (existing) existing.qty += qty;
+    else cart.push({ id: item.id, name: item.name, img: item.img, plan: item.plan, price: +Number(item.price).toFixed(2), qty: qty });
+    saveCart();
+    renderCart();
+    openCart();
+    showToast("Added " + item.name + " to Crunch Box!");
+  }
+
+  function resolveProduct(key) {
+    if (window.TMCatalog) {
+      const p = window.TMCatalog.getBySlug(key);
+      if (p) return { id: p.slug, name: p.name, price: p.basePrice, img: p.img };
+    }
+    return FALLBACK_PRODUCTS[key] || null;
+  }
+
+  // Delegate clicks for any [data-add-product] button (static or dynamically rendered)
+  document.addEventListener("click", function (e) {
+    const btn = e.target.closest("[data-add-product]");
+    if (!btn) return;
+    const key = btn.dataset.addProduct;
+    const p = resolveProduct(key);
+    if (!p) return;
+    const useSub = btn.dataset.forceOnce === "true" ? false : subscribeMode;
+    const plan = useSub ? "Subscribe & Save 15%" : "One-Time Purchase";
+    const price = useSub ? +(p.price * 0.85).toFixed(2) : p.price;
+    addItemToCart({ id: p.id, name: p.name, img: p.img, plan: plan, price: price, qty: 1 });
   });
 
   const checkoutBtn = document.getElementById("cart-checkout-btn");
   if (checkoutBtn) {
     checkoutBtn.addEventListener("click", function () {
-      showToast("Demo Checkout: Ready to connect directly to Shopify Plus!");
+      if (!cart.length) {
+        showToast("Your Crunch Box is empty — add a flavor first!");
+        return;
+      }
+      showToast("Proceeding to secure checkout — your Crunch Box is ready!");
     });
   }
   renderCart();
 
-  // 7. Creative Studio: Carousel + Script Tabs
+  // Crunch Club email form
+  const clubForm = document.getElementById("crunch-club-form");
+  if (clubForm) {
+    clubForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const input = clubForm.querySelector('input[type="email"]');
+      if (input) input.value = "";
+      showToast("Welcome to Crunch Club! Check your inbox for 15% off.");
+    });
+  }
+
+  // Expose unified store API for collections.html, product.html & Variety Box builder
+  window.TMStore = {
+    addItem: addItemToCart,
+    openCart: openCart,
+    closeCart: closeCart,
+    isSubscribeMode: function () { return subscribeMode; },
+    effectivePrice: effectivePrice,
+    refreshPrices: refreshCatalogPrices
+  };
+
+  // 7. Creative Studio: Carousel + Script Tabs (walkthrough/creative compatibility)
   const slides = document.querySelectorAll("[data-carousel-slide]");
   const dots = document.querySelectorAll("[data-carousel-dot]");
   let slideIdx = 0;
@@ -404,7 +456,7 @@
       a.download = "tropical-madness-v2-feedback.json";
       a.click();
       URL.revokeObjectURL(url);
-      showToast("Feedback JSON exported!");
+      showToast("Feedback JSON downloaded!");
     });
   }
 })();

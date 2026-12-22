@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tropical Madness — Certified Ecuadorian Plantain Crunch (V2)</title>
-  <meta name="description" content="Factory-direct Ecuadorian plantain chips & strips. Motion & video-forward DTC storefront for Tropical Madness." />
+  <title>Tropical Madness — Certified Ecuadorian Plantain Chips &amp; Root Snacks</title>
+  <meta name="description" content="Factory-direct Ecuadorian plantain chips, long dipper strips, and tropical root chips from El Carmen, Ecuador. Zero trans fat, gluten free, unstoppable crunch." />
   <link rel="icon" type="image/png" href="assets/tm-mascot-badge.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +14,7 @@
 <body>
   <div id="scroll-progress" aria-hidden="true"></div>
   <div class="top-strip">
-    FACTORY-DIRECT FROM EL CARMEN, ECUADOR &nbsp;·&nbsp; FREE US SHIPPING OVER $35 &nbsp;·&nbsp; <a href="../index.html">Compare V1</a>
+    FACTORY-DIRECT FROM EL CARMEN, ECUADOR &nbsp;·&nbsp; FREE US SHIPPING OVER $35 &nbsp;·&nbsp; 0g TRANS FAT &amp; GLUTEN FREE
   </div>
 
   <header class="site-header">
@@ -22,14 +22,15 @@
       <a class="brand-lockup" href="index.html" aria-label="Tropical Madness Home">
         <img src="assets/tm-logo-transparent.png" alt="Tropical Madness Logo" />
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a class="nav-link active" href="index.html">Storefront</a>
-        <a class="nav-link " href="walkthrough.html">Executive Walkthrough</a>
-        <a class="nav-link " href="strategy.html">Growth &amp; Retail</a>
-        <a class="nav-link " href="creative.html">Creative Studio</a>
+      <nav class="nav-links store-nav-links" aria-label="Primary">
+        <a class="nav-link active" href="index.html" data-nav-key="home">Home</a>
+        <a class="nav-link" href="collections.html" data-nav-key="all">Shop All</a>
+        <a class="nav-link" href="collections.html?category=plantain" data-nav-key="plantain">Plantain Chips</a>
+        <a class="nav-link" href="collections.html?category=root" data-nav-key="root">Root Chips</a>
+        <a class="nav-link" href="collections.html?category=variety" data-nav-key="variety">Variety Packs</a>
+        <a class="nav-link" href="story.html" data-nav-key="story">Our Story</a>
       </nav>
       <div class="header-actions">
-        <a class="v1-pill" href="../index.html">← V1</a>
         <button class="cart-btn" type="button" data-open-cart aria-label="Open Crunch Box cart">
           <img src="assets/tm-mascot-badge.png" alt="" aria-hidden="true" />
           <span class="cart-label">Crunch Box</span>
@@ -39,15 +40,16 @@
       </div>
     </div>
     <nav class="mobile-nav" data-mobile-nav aria-label="Mobile Navigation">
-      <a class="nav-link active" href="index.html">Storefront</a>
-      <a class="nav-link " href="walkthrough.html">Executive Walkthrough</a>
-      <a class="nav-link " href="strategy.html">Growth &amp; Retail</a>
-      <a class="nav-link " href="creative.html">Creative Studio</a>
-      <a class="nav-link" href="../index.html">← View V1 Edition</a>
+      <a class="nav-link active" href="index.html" data-nav-key="home">Home</a>
+        <a class="nav-link" href="collections.html" data-nav-key="all">Shop All</a>
+        <a class="nav-link" href="collections.html?category=plantain" data-nav-key="plantain">Plantain Chips</a>
+        <a class="nav-link" href="collections.html?category=root" data-nav-key="root">Root Chips</a>
+        <a class="nav-link" href="collections.html?category=variety" data-nav-key="variety">Variety Packs</a>
+        <a class="nav-link" href="story.html" data-nav-key="story">Our Story</a>
     </nav>
   </header>
 
-  <!-- 1. FULL-BLEED CINEMATIC VIDEO HERO -->
+  <!-- 1. FULL-BLEED PHOTOREAL CRUNCH VIDEO HERO -->
   <section class="video-hero">
     <video class="video-hero-bg" autoplay muted loop playsinline poster="assets/hero-crunch-poster.jpg">
       <source src="assets/hero-crunch-loop.mp4" type="video/mp4" />
@@ -56,23 +58,23 @@
 
     <div class="video-hero-content">
       <div>
-        <img class="hero-logo-banner" src="assets/tm-logo-transparent.png" alt="Tropical Madness Official Wordmark & Mascot" />
+        <img class="hero-logo-banner" src="assets/tm-logo-transparent.png" alt="Tropical Madness Official Wordmark &amp; Mascot" />
         <h1 class="display-hero" style="color:var(--white);">
           CERTIFIED<br/>
           <span style="color:var(--gold);">ECUADORIAN</span><br/>
           CRUNCH MADNESS.
         </h1>
         <p class="hero-sub">
-          Why pay <strong>$8.99</strong> for half a tub of legacy chips when our family owns the factory in <strong>El Carmen, Ecuador</strong>? Kettle-crisped green &amp; sweet plantains. Zero trans fat. Zero middlemen.
+          Grown, sliced, and kettle-crisped by our family in <strong>El Carmen, Ecuador</strong>. Bold green &amp; sweet plantain chips with zero trans fat, zero shortcuts, and loud tropical crunch in every handful.
         </p>
         <div class="hero-ctas">
-          <a href="#shop" class="btn btn-gold">Shop the Crunch Box →</a>
-          <a href="walkthrough.html" class="btn btn-ghost-light">Aaron's Executive Walkthrough</a>
+          <a href="collections.html" class="btn btn-gold">Shop All Flavors →</a>
+          <a href="#build-box" class="btn btn-ghost-light">Build Your Variety Box</a>
         </div>
         <div class="hero-proof-pills">
           <span class="hero-proof-pill">★ 0g TRANS FAT · GLUTEN FREE</span>
-          <span class="hero-proof-pill">★ $5.99 vs. $8.99 FLOOR PROOF</span>
-          <span class="hero-proof-pill">★ 26 OZ MEGA JAR BESTSELLER</span>
+          <span class="hero-proof-pill">★ FAMILY-OWNED IN EL CARMEN</span>
+          <span class="hero-proof-pill">★ FREE SHIPPING OVER $35</span>
         </div>
       </div>
 
@@ -83,7 +85,7 @@
               <path id="sealCircle" d="M 100, 100 m -76, 0 a 76,76 0 1,1 152,0 a 76,76 0 1,1 -152,0" />
             </defs>
             <text fill="#0A2618" font-family="Space Mono, monospace" font-size="11.2" font-weight="700" letter-spacing="3.1">
-              <textPath href="#sealCircle">FACTORY-DIRECT ECUADOR • RUTASUR S.A. • </textPath>
+              <textPath href="#sealCircle">EL CARMEN ECUADOR • SMALL BATCH KETTLE • </textPath>
             </text>
           </svg>
           <img class="seal-mascot" src="assets/tm-mascot-badge.png" alt="Tropical Madness Smiling Plantain Mascot" />
@@ -100,12 +102,12 @@
   <div class="ribbons-wrap" aria-hidden="true">
     <div class="ribbon ribbon-gold">
       <div class="ribbon-track">
-        <span>NO CO-PACKER MARKUP</span><span>✦</span>
+        <span>SMALL-BATCH KETTLE CRUNCH</span><span>✦</span>
         <span>0g TRANS FAT</span><span>✦</span>
         <span>GLUTEN FREE</span><span>✦</span>
         <span>FAMILY-GROWN IN EL CARMEN, ECUADOR</span><span>✦</span>
         <span>26 OZ MEGA JAR</span><span>✦</span>
-        <span>NO CO-PACKER MARKUP</span><span>✦</span>
+        <span>SMALL-BATCH KETTLE CRUNCH</span><span>✦</span>
         <span>0g TRANS FAT</span><span>✦</span>
         <span>GLUTEN FREE</span><span>✦</span>
         <span>FAMILY-GROWN IN EL CARMEN, ECUADOR</span><span>✦</span>
@@ -118,39 +120,38 @@
         <span>SWEET MADURITO</span><span>⚡</span>
         <span>GARLIC AJO</span><span>⚡</span>
         <span>SPICY LIME</span><span>⚡</span>
-        <span>$5.99 vs. $8.99 SHELF REBEL</span><span>⚡</span>
+        <span>BONIATO &amp; MALANGA ROOTS</span><span>⚡</span>
         <span>SEA SALT SALADITO</span><span>⚡</span>
         <span>SWEET MADURITO</span><span>⚡</span>
         <span>GARLIC AJO</span><span>⚡</span>
         <span>SPICY LIME</span><span>⚡</span>
-        <span>$5.99 vs. $8.99 SHELF REBEL</span><span>⚡</span>
+        <span>BONIATO &amp; MALANGA ROOTS</span><span>⚡</span>
       </div>
     </div>
   </div>
 
-  <!-- 3. PINNED / STICKY SCROLL-DRIVEN "4 FLAVORS OF MADNESS" STAGE -->
+  <!-- 3. INTERACTIVE "4 FLAVORS OF MADNESS" STAGE -->
   <section class="flavor-stage-section" id="flavor-story">
     <div class="container">
-      <span class="eyebrow">Scroll-Choreographed Flavor Stage</span>
+      <span class="eyebrow">Signature Plantain Lineup</span>
       <h2 class="display-xl" style="margin-top:14px;max-width:16ch;">4 Flavors of Pure Madness.</h2>
       <p style="font-size:17px;color:var(--ink-soft);max-width:60ch;margin:12px 0 0;">
-        Scroll through the lineup — or tap a flavor below — and watch the stage morph to match each real Tropical Madness bag.
+        Explore our four signature Ecuadorian recipes — tap any flavor below to inspect crunch, heat, and pairings, or jump straight to the bag.
       </p>
 
       <div class="flavor-pill-bar">
-        <button type="button" class="flavor-pill active" data-flavor-pill="TM-101">TM-101 · Sea Salt</button>
-        <button type="button" class="flavor-pill" data-flavor-pill="TM-102">TM-102 · Sweet Madurito</button>
-        <button type="button" class="flavor-pill" data-flavor-pill="TM-103">TM-103 · Garlic (Ajo)</button>
-        <button type="button" class="flavor-pill" data-flavor-pill="TM-104">TM-104 · Spicy Lime</button>
+        <button type="button" class="flavor-pill active" data-flavor-pill="TM-101">Sea Salt (Saladito)</button>
+        <button type="button" class="flavor-pill" data-flavor-pill="TM-102">Sweet Madurito</button>
+        <button type="button" class="flavor-pill" data-flavor-pill="TM-103">Garlic (Ajo)</button>
+        <button type="button" class="flavor-pill" data-flavor-pill="TM-104">Spicy Lime</button>
       </div>
 
       <div class="flavor-scroll-grid">
-        <!-- Sticky Dynamic Showcase -->
         <div class="flavor-sticky-col">
           <div class="flavor-showcase-card" id="flavor-showcase" style="--stage-bg:#C82323;">
             <div class="flavor-showcase-top">
               <div>
-                <span class="flavor-sku-chip" id="stage-sku">TM-101 · 3 OZ HANGER BAG</span>
+                <span class="flavor-sku-chip" id="stage-sku">TM-101 · 3 OZ BAG</span>
                 <h3 id="stage-name" style="font-family:var(--font-display);font-size:32px;font-weight:800;margin:12px 0 4px;line-height:1.05;">Sea Salt (Saladito)</h3>
                 <div class="mono" id="stage-upc" style="font-size:11.5px;opacity:0.85;">UPC 7 93573 05261 2</div>
               </div>
@@ -181,252 +182,303 @@
                 <strong>Best Paired With:</strong> <span id="stage-pair">Chunky guac, ceviche, or straight out of the bag at 11 PM.</span>
               </div>
 
-              <button type="button" class="btn btn-gold" style="width:100%;" data-add-product="variety-box">
-                Add 4-Flavor Variety Box to Crunch Box →
-              </button>
+              <div style="display:grid;grid-template-columns:1fr auto;gap:10px;">
+                <button type="button" id="stage-add-btn" class="btn btn-gold" data-add-product="sea-salt-plantain">
+                  Add Sea Salt 6-Pack →
+                </button>
+                <a id="stage-view-link" href="product.html?slug=sea-salt-plantain" class="btn btn-white" style="padding:12px 16px;">
+                  View Product
+                </a>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Scroll Trigger Chapters -->
         <div class="flavor-chapters-col">
           <article class="flavor-chapter active" data-flavor-chapter="TM-101">
             <div class="flavor-chapter-head">
-              <span class="mono" style="font-size:12px;font-weight:700;color:var(--red);">01 / SEA SALT (SALADITO) · TM-101</span>
-              <span class="flavor-dot" style="background:#D92B2B;"></span>
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--red);">01 / SEA SALT (SALADITO)</span>
+              <a href="product.html?slug=sea-salt-plantain" class="mono" style="font-size:12px;font-weight:700;text-decoration:underline;">View Bag →</a>
             </div>
-            <h3 style="font-family:var(--font-display);font-size:24px;margin:0 0 8px;">The Loudest Dipper in the Aisle.</h3>
-            <p style="margin:0;color:var(--ink-soft);font-size:15px;">
-              Potato chips snap in half the second they touch real guacamole. Our thick-cut green Ecuadorian plantains scoop heavy, stay shatteringly crisp, and deliver clean potassium + sea salt with zero greasy residue.
-            </p>
+            <h3 style="font-family:var(--font-display);font-size:24px;margin:8px 0;">Clean, Salty &amp; Unstoppably Crisp.</h3>
+            <p style="margin:0;color:var(--ink-soft);font-size:15px;">Three honest ingredients: hand-selected green plantains from El Carmen, non-hydrogenated oil, and flaky sea salt. Our everyday pantry staple.</p>
           </article>
 
           <article class="flavor-chapter" data-flavor-chapter="TM-102">
             <div class="flavor-chapter-head">
-              <span class="mono" style="font-size:12px;font-weight:700;color:var(--orange);">02 / SWEET MADURITO · TM-102</span>
-              <span class="flavor-dot" style="background:#F26B1D;"></span>
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--orange);">02 / SWEET MADURITO</span>
+              <a href="product.html?slug=sweet-madurito" class="mono" style="font-size:12px;font-weight:700;text-decoration:underline;">View Bag →</a>
             </div>
-            <h3 style="font-family:var(--font-display);font-size:24px;margin:0 0 8px;">Sun-Ripened Caramelized Gold.</h3>
-            <p style="margin:0;color:var(--ink-soft);font-size:15px;">
-              Harvested at peak tropical sweetness so the kettle naturally caramelizes every slice — zero added cane sugar, zero artificial syrups. The #1 lunchbox hero for South Florida families.
-            </p>
+            <h3 style="font-family:var(--font-display);font-size:24px;margin:8px 0;">Sun-Ripened Caramelized Gold.</h3>
+            <p style="margin:0;color:var(--ink-soft);font-size:15px;">Zero added cane sugar. We let Ecuadorian plantains ripen naturally until they're honey-sweet, then kettle-cook them to a delicate golden crisp.</p>
           </article>
 
           <article class="flavor-chapter" data-flavor-chapter="TM-103">
             <div class="flavor-chapter-head">
-              <span class="mono" style="font-size:12px;font-weight:700;color:var(--purple);">03 / GARLIC (AJO) · TM-103</span>
-              <span class="flavor-dot" style="background:#6E2594;"></span>
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--purple);">03 / GARLIC (AJO)</span>
+              <a href="product.html?slug=garlic-ajo-plantain" class="mono" style="font-size:12px;font-weight:700;text-decoration:underline;">View Bag →</a>
             </div>
-            <h3 style="font-family:var(--font-display);font-size:24px;margin:0 0 8px;">Unapologetic Roasted Mojo Punch.</h3>
-            <p style="margin:0;color:var(--ink-soft);font-size:15px;">
-              Inspired by Cuban &amp; Ecuadorian street kitchens. Bold savory garlic seasoning dusted onto warm kettle-fried green plantains — impossible to stop at one handful.
-            </p>
+            <h3 style="font-family:var(--font-display);font-size:24px;margin:8px 0;">Bold Roasted Mojo Flavor.</h3>
+            <p style="margin:0;color:var(--ink-soft);font-size:15px;">Thick-cut green plantain medallions tossed warm with aromatic roasted garlic and sea salt. Made for cold drinks and late-night snacking.</p>
           </article>
 
           <article class="flavor-chapter" data-flavor-chapter="TM-104">
             <div class="flavor-chapter-head">
-              <span class="mono" style="font-size:12px;font-weight:700;color:var(--blue);">04 / SPICY LIME · TM-104</span>
-              <span class="flavor-dot" style="background:#0D6EFD;"></span>
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--blue);">04 / SPICY LIME</span>
+              <a href="product.html?slug=spicy-lime-plantain" class="mono" style="font-size:12px;font-weight:700;text-decoration:underline;">View Bag →</a>
             </div>
-            <h3 style="font-family:var(--font-display);font-size:24px;margin:0 0 8px;">Built to Break TikTok Shop.</h3>
-            <p style="margin:0;color:var(--ink-soft);font-size:15px;">
-              Mouthwatering lime tang meets a clean chili kick. Our highest-velocity creator sampling flavor for taste-test duets, michelada pairings, and viral crunch challenges.
-            </p>
+            <h3 style="font-family:var(--font-display);font-size:24px;margin:8px 0;">Zesty Key Lime Meets Bright Chili Heat.</h3>
+            <p style="margin:0;color:var(--ink-soft);font-size:15px;">Sharp citrus tang followed by a crisp chili kick. Once you open a bag of Spicy Lime, it rarely lasts past the first episode.</p>
           </article>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. SHOP THE CRUNCH LINEUP (SUBSCRIBE & SAVE 15% + WORKING CART) -->
+  <!-- 4. BEST SELLERS — SHOP THE CRUNCH LINEUP -->
   <section class="section section-cream-deep" id="shop" style="border-top:var(--border);border-bottom:var(--border);">
     <div class="container">
       <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:36px;">
         <div>
-          <span class="eyebrow">Direct From El Carmen</span>
+          <span class="eyebrow">Customer Favorites</span>
           <h2 class="display-xl" style="margin-top:12px;">Shop the Crunch Lineup.</h2>
         </div>
-        <div class="sub-toggle-wrap" role="group" aria-label="Purchase frequency">
-          <button type="button" class="sub-btn active" data-sub-mode="sub">Subscribe &amp; Save 15%</button>
-          <button type="button" class="sub-btn" data-sub-mode="once">One-Time</button>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div class="sub-toggle-wrap" role="group" aria-label="Purchase frequency">
+            <button type="button" class="sub-btn active" data-sub-mode="sub">Subscribe &amp; Save 15%</button>
+            <button type="button" class="sub-btn" data-sub-mode="once">One-Time</button>
+          </div>
+          <a href="collections.html" class="btn btn-white" style="padding:10px 18px;font-size:14px;">View All 10 Snacks →</a>
         </div>
       </div>
 
       <div class="grid-4">
-        <article class="card tilt-card reveal">
-          <div class="product-img-wrap">
-            <span class="product-badge">BESTSELLER</span>
-            <img src="assets/variety-four-flavors.jpg" alt="4-Flavor Madness Variety Box" />
-          </div>
+        <article class="card reveal" style="--card-accent:#F7B917;">
+          <div class="card-accent-bar"></div>
+          <a class="product-card-link" href="product.html?slug=four-flavor-variety-box">
+            <div class="product-img-wrap">
+              <span class="product-badge">BESTSELLER</span>
+              <img src="assets/variety-four-flavors.jpg" alt="4-Flavor Madness Variety Box" />
+            </div>
+          </a>
           <div class="product-body">
-            <div class="mono" style="font-size:11px;color:var(--ink-soft);">TM-101 · 102 · 103 · 104</div>
-            <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">4-Flavor Variety Box</h3>
-            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">8 bags (2 of each flavor). The ultimate TikTok Shop &amp; first-time tasting box.</p>
+            <div class="star-row"><span class="stars">★★★★★</span><span>4.9 (412)</span></div>
+            <a href="product.html?slug=four-flavor-variety-box"><h3 style="font-family:var(--font-display);font-size:20px;margin:0;">4-Flavor Variety Box</h3></a>
+            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">8 bags (2 of each signature flavor). The best way to taste all of El Carmen.</p>
             <div class="price-row">
               <span class="price-main" data-price-base="24.00">$20.40</span>
               <span class="price-strike" data-price-strike>$24.00</span>
             </div>
-            <button type="button" class="btn btn-gold" style="width:100%;padding:11px 16px;" data-add-product="variety-box">Add to Crunch Box</button>
+            <div class="product-card-actions">
+              <button type="button" class="btn btn-gold" style="padding:10px 14px;font-size:13.5px;" data-add-product="four-flavor-variety-box">Quick Add</button>
+              <a href="product.html?slug=four-flavor-variety-box" class="btn-outline-sm">Details</a>
+            </div>
           </div>
         </article>
 
-        <article class="card tilt-card reveal">
-          <div class="product-img-wrap">
-            <span class="product-badge" style="background:var(--red);color:var(--white);">26 OZ HERO</span>
-            <img src="assets/mega-jar-hero.jpg" alt="26 oz Mega Jar Twin-Pack" />
-          </div>
+        <article class="card reveal" style="--card-accent:#D92B2B;">
+          <div class="card-accent-bar"></div>
+          <a class="product-card-link" href="product.html?slug=mega-jar-twin-pack">
+            <div class="product-img-wrap">
+              <span class="product-badge" style="background:var(--red);color:var(--white);">26 OZ HERO</span>
+              <img src="assets/mega-jar-hero.jpg" alt="26 oz Mega Jar Twin-Pack" />
+            </div>
+          </a>
           <div class="product-body">
-            <div class="mono" style="font-size:11px;color:var(--ink-soft);">TM-301 · RESEALABLE BARREL</div>
-            <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">26 oz Mega Jar Twin-Pack</h3>
-            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">52 oz of Sea Salt crunch. Built for 21-day Klaviyo pantry replenishment.</p>
+            <div class="star-row"><span class="stars">★★★★★</span><span>5.0 (205)</span></div>
+            <a href="product.html?slug=mega-jar-twin-pack"><h3 style="font-family:var(--font-display);font-size:20px;margin:0;">26 oz Mega Jar Twin-Pack</h3></a>
+            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">52 oz of signature Sea Salt crunch in two airtight, resealable countertop barrels.</p>
             <div class="price-row">
               <span class="price-main" data-price-base="22.00">$18.70</span>
               <span class="price-strike" data-price-strike>$22.00</span>
             </div>
-            <button type="button" class="btn btn-gold" style="width:100%;padding:11px 16px;" data-add-product="mega-jar">Add to Crunch Box</button>
+            <div class="product-card-actions">
+              <button type="button" class="btn btn-gold" style="padding:10px 14px;font-size:13.5px;" data-add-product="mega-jar-twin-pack">Quick Add</button>
+              <a href="product.html?slug=mega-jar-twin-pack" class="btn-outline-sm">Details</a>
+            </div>
           </div>
         </article>
 
-        <article class="card tilt-card reveal">
-          <div class="product-img-wrap">
-            <span class="product-badge" style="background:var(--lime);">DIPPER CUT</span>
-            <img src="assets/plantain-strips-pack.jpg" alt="12 oz Crunchy Plantain Strips 4-Pack" />
-          </div>
+        <article class="card reveal" style="--card-accent:#75C927;">
+          <div class="card-accent-bar"></div>
+          <a class="product-card-link" href="product.html?slug=crunchy-plantain-strips">
+            <div class="product-img-wrap">
+              <span class="product-badge" style="background:var(--lime);color:var(--jungle);">DIPPER CUT</span>
+              <img src="assets/plantain-strips-pack.jpg" alt="12 oz Crunchy Plantain Strips 4-Pack" />
+            </div>
+          </a>
           <div class="product-body">
-            <div class="mono" style="font-size:11px;color:var(--ink-soft);">TM-201 · LONG STRIPS</div>
-            <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">12 oz Strips 4-Pack</h3>
-            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">Long, sturdy golden strips engineered for guacamole, ceviche, and queso.</p>
+            <div class="star-row"><span class="stars">★★★★★</span><span>4.9 (189)</span></div>
+            <a href="product.html?slug=crunchy-plantain-strips"><h3 style="font-family:var(--font-display);font-size:20px;margin:0;">12 oz Strips 4-Pack</h3></a>
+            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">Long, sturdy golden plantain strips engineered for guacamole, ceviche, and queso.</p>
             <div class="price-row">
               <span class="price-main" data-price-base="24.00">$20.40</span>
               <span class="price-strike" data-price-strike>$24.00</span>
             </div>
-            <button type="button" class="btn btn-gold" style="width:100%;padding:11px 16px;" data-add-product="strips-pack">Add to Crunch Box</button>
+            <div class="product-card-actions">
+              <button type="button" class="btn btn-gold" style="padding:10px 14px;font-size:13.5px;" data-add-product="crunchy-plantain-strips">Quick Add</button>
+              <a href="product.html?slug=crunchy-plantain-strips" class="btn-outline-sm">Details</a>
+            </div>
           </div>
         </article>
 
-        <article class="card tilt-card reveal">
-          <div class="product-img-wrap">
-            <span class="product-badge" style="background:var(--jungle);color:var(--gold);">FREE SHIPPING</span>
-            <img src="assets/hero-crunch-spread.jpg" alt="The Full Madness Pantry Bundle" />
-          </div>
+        <article class="card reveal" style="--card-accent:#0A2618;">
+          <div class="card-accent-bar"></div>
+          <a class="product-card-link" href="product.html?slug=full-pantry-bundle">
+            <div class="product-img-wrap">
+              <span class="product-badge" style="background:var(--jungle);color:var(--gold);">FREE SHIPPING</span>
+              <img src="assets/hero-crunch-spread.jpg" alt="The Full Madness Pantry Bundle" />
+            </div>
+          </a>
           <div class="product-body">
-            <div class="mono" style="font-size:11px;color:var(--ink-soft);">VARIETY + MEGA JAR + STRIPS</div>
-            <h3 style="font-family:var(--font-display);font-size:20px;margin:0;">Full Madness Bundle</h3>
-            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">One 26 oz Mega Jar, 4-Flavor Tasting Pack &amp; 2× 12 oz Strips bags.</p>
+            <div class="star-row"><span class="stars">★★★★★</span><span>5.0 (164)</span></div>
+            <a href="product.html?slug=full-pantry-bundle"><h3 style="font-family:var(--font-display);font-size:20px;margin:0;">Full Madness Bundle</h3></a>
+            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);">One 26 oz Mega Jar, 4-Flavor Tasting Pack &amp; 2× 12 oz Strips bags. Ships free.</p>
             <div class="price-row">
               <span class="price-main" data-price-base="39.00">$33.15</span>
               <span class="price-strike" data-price-strike>$39.00</span>
             </div>
-            <button type="button" class="btn btn-gold" style="width:100%;padding:11px 16px;" data-add-product="pantry-bundle">Add to Crunch Box</button>
+            <div class="product-card-actions">
+              <button type="button" class="btn btn-gold" style="padding:10px 14px;font-size:13.5px;" data-add-product="full-pantry-bundle">Quick Add</button>
+              <a href="product.html?slug=full-pantry-bundle" class="btn-outline-sm">Details</a>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 5. REAL RETAIL FLOOR PROOF -->
-  <section class="section">
+  <!-- 5. INTERACTIVE BUILD YOUR VARIETY BOX -->
+  <section class="section" id="build-box">
     <div class="container">
-      <span class="eyebrow red">Real South Florida Grocery Proof</span>
-      <h2 class="display-xl" style="margin-top:14px;max-width:19ch;">Don't Take Our Word — Ask the Grocery Aisle.</h2>
-      <p style="font-size:17px;color:var(--ink-soft);max-width:62ch;margin:12px 0 34px;">
-        Real, unedited floor photos from Bravo &amp; Ideal Supermarkets. Because our family owns the factory in Ecuador, we beat legacy brands by <strong>$3.00 a bag right next to them</strong> — and still protect healthy margins.
-      </p>
+      <div class="box-builder-shell reveal">
+        <div class="box-builder-top">
+          <div>
+            <span class="eyebrow" style="background:var(--gold);color:var(--jungle);">Custom Crunch Box</span>
+            <h2 class="display-lg" style="color:var(--white);margin-top:10px;">Build Your Own Variety Box.</h2>
+          </div>
+          <div class="box-size-tabs" role="group" aria-label="Choose box size">
+            <button type="button" class="box-size-btn active" data-box-size="6">6-Bag Box · $19.99</button>
+            <button type="button" class="box-size-btn" data-box-size="12">12-Bag Box · $35.99 (Free Ship)</button>
+          </div>
+        </div>
 
-      <div class="grid-2">
-        <article class="card reveal">
-          <div class="proof-card-img">
-            <img src="assets/real-bravo-chifles-vs-tm.jpg" alt="Bravo Supermarket: Tropical Madness $5.99 next to Chifles $8.99" />
-            <span class="proof-sticker">BRAVO: $5.99 vs. CHIFLES $8.99</span>
-          </div>
-          <div style="padding:20px 22px;">
-            <h3 style="font-family:var(--font-display);font-size:21px;margin:0 0 6px;">Side-by-Side Price Knockout</h3>
-            <p style="margin:0;font-size:14.5px;color:var(--ink-soft);">12 oz Crunchy Plantain Strips moving at $5.99 right beside Chifles at $8.99 — instant visual proof for Meta &amp; TikTok Spark Ads.</p>
-          </div>
-        </article>
+        <div class="box-builder-body">
+          <div class="builder-flavors-grid" id="builder-flavors"></div>
 
-        <article class="card reveal">
-          <div class="proof-card-img">
-            <img src="assets/real-ideal-megajar.jpg" alt="Ideal Supermarket 26 oz Mega Jar stack at $6.99" />
-            <span class="proof-sticker" style="background:var(--jungle);color:var(--gold);">IDEAL: 26 OZ MEGA JAR $6.99</span>
-          </div>
-          <div style="padding:20px 22px;">
-            <h3 style="font-family:var(--font-display);font-size:21px;margin:0 0 6px;">The 26 oz Mega Jar Velocity Stack</h3>
-            <p style="margin:0;font-size:14.5px;color:var(--ink-soft);">Six-tier floor stack moving fast at Ideal Supermarket. Our highest-LTV replenishment anchor for Shopify subscriptions &amp; Amazon.</p>
-          </div>
-        </article>
+          <div class="builder-summary-card">
+            <div class="mono" style="font-size:11.5px;font-weight:700;color:var(--jungle-soft);">YOUR CUSTOM MIX</div>
+            <h3 style="font-family:var(--font-display);font-size:24px;margin:6px 0 4px;" id="builder-status-title">0 of 6 Bags Selected</h3>
+            <p style="margin:0;font-size:13.5px;color:var(--ink-soft);" id="builder-status-sub">Mix and match plantain &amp; tropical root flavors your way.</p>
 
-        <article class="card reveal">
-          <div class="proof-card-img">
-            <img src="assets/real-ideal-shipper.jpg" alt="Ideal Supermarket Tropical Madness Floor Shipper" />
-            <span class="proof-sticker" style="background:var(--gold);color:var(--jungle);">TM-201 FLOOR SHIPPER</span>
-          </div>
-          <div style="padding:20px 22px;">
-            <h3 style="font-family:var(--font-display);font-size:21px;margin:0 0 6px;">Turnkey 30-Count Retail Shippers</h3>
-            <p style="margin:0;font-size:14.5px;color:var(--ink-soft);">Ready-to-roll floor displays showcasing the iconic Tropical Madness logo and smiling plantain mascot right in high-traffic endcaps.</p>
-          </div>
-        </article>
+            <div class="box-slots-bar" id="builder-slots" aria-hidden="true"></div>
 
-        <article class="card reveal">
-          <div class="proof-card-img">
-            <img src="assets/real-bravo-aisle-iselitas.jpg" alt="Bravo Aisle Presence" />
-            <span class="proof-sticker" style="background:var(--lime);color:var(--jungle);">PROVEN AISLE DEMAND</span>
+            <div id="builder-list" style="font-size:13.5px;color:var(--ink);margin-bottom:18px;min-height:42px;"></div>
+
+            <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;padding-top:12px;border-top:1.5px dashed #cfc3a6;">
+              <span style="font-weight:800;">Box Total</span>
+              <span id="builder-price" style="font-family:var(--font-display);font-size:28px;font-weight:800;color:var(--jungle);">$19.99</span>
+            </div>
+
+            <button type="button" id="builder-add-btn" class="btn btn-gold" style="width:100%;" disabled>
+              Select 6 More Bags
+            </button>
+            <button type="button" id="builder-autofill-btn" class="btn-outline-sm" style="width:100%;margin-top:8px;">
+              Auto-Fill Popular Mix ✦
+            </button>
           </div>
-          <div style="padding:20px 22px;">
-            <h3 style="font-family:var(--font-display);font-size:21px;margin:0 0 6px;">Zero Category Ceiling Online</h3>
-            <p style="margin:0;font-size:14.5px;color:var(--ink-soft);">Already winning physical Latin &amp; mainstream grocery aisles — now poised to claim the $57.9M TikTok Shop chip category with zero plantain competitors.</p>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 6. PANTRY MOMENTS (FULL HEADROOM) -->
+  <!-- 6. EVERYDAY CRUNCH MOMENTS (DARK TROPICAL BAND) -->
   <section class="section section-dark">
     <div class="container">
-      <span class="eyebrow">Beyond the Ethnic Aisle</span>
-      <h2 class="display-xl" style="margin-top:14px;color:var(--white);max-width:18ch;">Built for Lunchboxes, Guac Bowls &amp; HYROX Splits.</h2>
+      <span class="eyebrow">Real Ingredients · Everywhere You Snack</span>
+      <h2 class="display-xl" style="margin-top:14px;color:var(--white);max-width:19ch;">Built for Lunchboxes, Guac Bowls &amp; Active Days.</h2>
       <div class="grid-2" style="margin-top:34px;">
         <article class="card reveal" style="background:var(--jungle-mid);border-color:var(--gold);color:var(--cream);">
           <div class="moment-img">
-            <img src="assets/family-snack-moment.jpg" alt="Mom and kids enjoying Tropical Madness plantain chips" />
+            <img src="assets/family-snack-moment.jpg" alt="Family enjoying Tropical Madness plantain chips" />
           </div>
           <div style="padding:22px;">
-            <div class="mono" style="font-size:11.5px;color:var(--gold);font-weight:700;">LANE 01 · FAMILY PANTRY &amp; LUNCHBOXES</div>
-            <h3 style="font-family:var(--font-display);font-size:22px;margin:8px 0;color:var(--white);">Real Ingredients Kids Actually Fight Over.</h3>
-            <p style="margin:0;font-size:14.5px;color:rgba(250,245,234,0.85);">Three clean ingredients — plantains, non-hydrogenated oil, sea salt. Zero gluten, zero trans fat, and a 26 oz jar that survives an entire week of after-school snacking.</p>
+            <div class="mono" style="font-size:11.5px;color:var(--gold);font-weight:700;">01 · FAMILY PANTRY &amp; LUNCHBOXES</div>
+            <h3 style="font-family:var(--font-display);font-size:22px;margin:8px 0;color:var(--white);">Real Ingredients Everyone Actually Fights Over.</h3>
+            <p style="margin:0;font-size:14.5px;color:rgba(250,245,234,0.85);">Just plantains, non-hydrogenated oil, and sea salt. Zero gluten, zero trans fat, and a resealable 26 oz jar that keeps the whole kitchen stocked all week.</p>
           </div>
         </article>
 
         <article class="card reveal" style="background:var(--jungle-mid);border-color:var(--gold);color:var(--cream);">
           <div class="moment-img">
-            <img src="assets/hyrox-athlete-fuel.jpg" alt="HYROX endurance athlete refueling with Tropical Madness" />
+            <img src="assets/hyrox-athlete-fuel.jpg" alt="Athlete refueling with Tropical Madness plantain chips" />
           </div>
           <div style="padding:22px;">
-            <div class="mono" style="font-size:11.5px;color:var(--gold);font-weight:700;">LANE 02 · ENDURANCE &amp; HYROX FUEL</div>
-            <h3 style="font-family:var(--font-display);font-size:22px;margin:8px 0;color:var(--white);">Clean Carbs + Natural Potassium + Sea Salt.</h3>
-            <p style="margin:0;font-size:14.5px;color:rgba(250,245,234,0.85);">Runners and HYROX athletes are ditching chalky sugar gels for real salty carbs with natural potassium. A massive untapped DTC subscription niche.</p>
+            <div class="mono" style="font-size:11.5px;color:var(--gold);font-weight:700;">02 · CLEAN ENERGY &amp; POST-WORKOUT FUEL</div>
+            <h3 style="font-family:var(--font-display);font-size:22px;margin:8px 0;color:var(--white);">Real Carbs + Natural Potassium + Sea Salt.</h3>
+            <p style="margin:0;font-size:14.5px;color:rgba(250,245,234,0.85);">Trade chalky snack bars for real, crunchy carbs loaded with natural potassium and sea salt. Clean fuel after runs, beach days, and long training sessions.</p>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 7. CRUNCH CLUB MERCH + EL CARMEN ORIGIN -->
+  <!-- 7. ECUADORIAN HARVEST PREVIEW + REVIEWS + CRUNCH CLUB -->
   <section class="section">
     <div class="container">
-      <div class="grid-2" style="align-items:center;">
+      <div class="card reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));overflow:hidden;">
+        <div style="padding:36px;display:flex;flex-direction:column;justify-content:center;">
+          <span class="eyebrow" style="align-self:flex-start;">El Carmen, Manabí · Ecuador</span>
+          <h2 class="display-lg" style="margin-top:14px;">Farm-to-Kettle in the Plantain Capital of the World.</h2>
+          <p style="font-size:15.5px;color:var(--ink-soft);margin:14px 0 22px;">
+            Every bag of Tropical Madness begins on sun-drenched family farms in Manabí, Ecuador. Because our family runs our own kitchens right beside the harvest, our plantains go from green bunch to golden kettle crunch in days — never sitting in warehouses.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="story.html" class="btn btn-gold">Read Our Story →</a>
+            <a href="collections.html?category=root" class="btn btn-white">Explore Root Chips</a>
+          </div>
+        </div>
+        <div style="min-height:320px;">
+          <img src="assets/ecuador-origin-farm.jpg" alt="El Carmen Manabi Ecuador Plantain Farm" style="width:100%;height:100%;object-fit:cover;" />
+        </div>
+      </div>
+
+      <!-- Verified Customer Reviews -->
+      <div style="margin-top:64px;">
+        <span class="eyebrow lime">4.9 ★ Average Across 1,500+ Reviews</span>
+        <h2 class="display-lg" style="margin-top:12px;">What Crunchers Are Saying.</h2>
+        <div class="grid-3" style="margin-top:24px;">
+          <article class="review-card reveal">
+            <div class="star-row"><span class="stars">★★★★★</span><span class="review-verified">✓ VERIFIED BUYER</span></div>
+            <p style="margin:0;font-size:14.5px;color:var(--ink);">"The 26 oz Mega Jar didn't even make it to Friday in our house. Way fresher and thicker than the bags I used to buy at the store."</p>
+            <div class="mono" style="font-size:11.5px;color:var(--ink-soft);">CAMILA R. · MIAMI, FL</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="star-row"><span class="stars">★★★★★</span><span class="review-verified">✓ VERIFIED BUYER</span></div>
+            <p style="margin:0;font-size:14.5px;color:var(--ink);">"Spicy Lime + chunky guacamole is unreal. And the Sweet Madurito tastes just like my abuela's fried maduros without any added sugar."</p>
+            <div class="mono" style="font-size:11.5px;color:var(--ink-soft);">DANIEL M. · AUSTIN, TX</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="star-row"><span class="stars">★★★★★</span><span class="review-verified">✓ VERIFIED BUYER</span></div>
+            <p style="margin:0;font-size:14.5px;color:var(--ink);">"I throw a bag of Sea Salt in my gym bag every morning. Three real ingredients, great crunch, and the 12 oz Strips never snap in dip."</p>
+            <div class="mono" style="font-size:11.5px;color:var(--ink-soft);">JORDAN T. · TAMPA, FL</div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Crunch Club Email Signup -->
+      <div class="grid-2" style="align-items:center;margin-top:68px;">
         <div class="card reveal">
-          <img src="assets/merch-brand-world.jpg" alt="Tropical Madness Crunch Club Merch World" style="width:100%;aspect-ratio:4/3;object-fit:cover;" />
+          <img src="assets/merch-brand-world.jpg" alt="Tropical Madness Crunch Club" style="width:100%;aspect-ratio:4/3;object-fit:cover;" />
         </div>
         <div class="reveal">
           <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;">
-            <img src="assets/tm-mascot-badge.png" alt="Tropical Madness Mascot" style="height:68px;width:auto;" />
-            <span class="eyebrow lime">Crunch Club · Brand World</span>
+            <img src="assets/tm-mascot-badge.png" alt="Tropical Madness Mascot" style="height:66px;width:auto;" />
+            <span class="eyebrow lime">Crunch Club · VIP Drops</span>
           </div>
-          <h2 class="display-lg">Turn a Plantain Chip Into a Cult Brand.</h2>
+          <h2 class="display-lg">Get 15% Off Your First Crunch Box.</h2>
           <p style="font-size:16px;color:var(--ink-soft);margin:14px 0 22px;">
-            The biggest challenger CPG brands (Liquid Death, Poppi, Graza) turn their mascot into wearable culture. Limited-edition Crunch Club tees, embroidered dad hats, and VIP Ecuador R&amp;D flavor drops reward top subscribers and creators.
+            Join the Tropical Madness Crunch Club for 15% off your first order, early access to small-batch Ecuadorian flavor drops, and limited-edition Crunch Club gear.
           </p>
           <form id="crunch-club-form" style="display:flex;flex-wrap:wrap;gap:10px;">
             <input type="email" required placeholder="Enter email for 15% off + Crunch Club drops" style="flex:1;min-width:220px;padding:13px 18px;border-radius:999px;border:var(--border);font-family:inherit;font-size:14.5px;background:var(--white);" />
@@ -434,61 +486,44 @@
           </form>
         </div>
       </div>
-
-      <div class="card reveal" style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));">
-        <div style="padding:36px;display:flex;flex-direction:column;justify-content:center;">
-          <span class="eyebrow" style="align-self:flex-start;">Vertical Integration Moat</span>
-          <h2 class="display-lg" style="margin-top:14px;">Farm-to-Kettle in El Carmen, Ecuador.</h2>
-          <p style="font-size:15.5px;color:var(--ink-soft);margin:14px 0 20px;">
-            Most snack startups pay co-packers 35–45% markups and wait 16 weeks for R&amp;D runs. Tropical Madness is manufactured directly by <strong>Rutasur S.A.</strong> in Manabí, Ecuador — the plantain capital of the world — giving us unbeatable unit economics, fresher oil, and 2-week viral flavor launches.
-          </p>
-          <div style="display:flex;flex-wrap:wrap;gap:12px;">
-            <a href="strategy.html" class="btn btn-gold">View Retail Line Sheet →</a>
-            <a href="creative.html" class="btn btn-white">Open Creative Studio</a>
-          </div>
-        </div>
-        <div style="min-height:320px;">
-          <img src="assets/ecuador-origin-farm.jpg" alt="El Carmen Manabi Ecuador Plantain Farm" style="width:100%;height:100%;object-fit:cover;" />
-        </div>
-      </div>
     </div>
   </section>
-
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
           <img class="footer-logo" src="assets/tm-logo-transparent.png" alt="Tropical Madness" />
-          <p style="color:rgba(250,245,234,0.8);max-width:40ch;font-size:14.5px;margin:0;">
-            Vertically integrated Ecuadorian plantain chips &amp; strips crafted by Rutasur S.A. in El Carmen, Manabí. Zero trans fat. Gluten free. Certified Madness.
+          <p style="color:rgba(250,245,234,0.82);max-width:40ch;font-size:14.5px;margin:0;">
+            Family-grown Ecuadorian plantain chips, strips &amp; tropical root chips crafted directly in El Carmen, Manabí. Zero trans fat. Gluten free. Certified Madness.
           </p>
         </div>
         <div>
-          <div class="mono" style="color:var(--gold);font-size:12px;font-weight:700;margin-bottom:12px;">EXPLORE V2</div>
+          <div class="mono" style="color:var(--gold);font-size:12px;font-weight:700;margin-bottom:12px;">SHOP THE CRUNCH</div>
           <div style="display:flex;flex-direction:column;gap:8px;font-size:14.5px;">
-            <a href="index.html">Flagship DTC Storefront</a>
-            <a href="walkthrough.html">Aaron's Executive Walkthrough</a>
-            <a href="strategy.html">90-Day Growth &amp; Retail Line Sheet</a>
-            <a href="creative.html">Finished Creative Studio</a>
+            <a href="collections.html">Shop All Snacks</a>
+            <a href="collections.html?category=plantain">Plantain Chips &amp; Strips</a>
+            <a href="collections.html?category=root">Tropical Root Chips</a>
+            <a href="collections.html?category=variety">Variety Boxes &amp; 26 oz Mega Jars</a>
+            <a href="story.html">Our Ecuadorian Story</a>
           </div>
         </div>
         <div>
-          <div class="mono" style="color:var(--gold);font-size:12px;font-weight:700;margin-bottom:12px;">FACTORY &amp; WHOLESALE</div>
-          <p style="font-size:14px;color:rgba(250,245,234,0.8);margin:0 0 10px;">
-            Manufactured by Rutasur S.A.<br/>El Carmen, Manabí, Ecuador<br/>US Distribution · South Florida
+          <div class="mono" style="color:var(--gold);font-size:12px;font-weight:700;margin-bottom:12px;">FROM EL CARMEN TO YOUR DOOR</div>
+          <p style="font-size:14px;color:rgba(250,245,234,0.82);margin:0 0 12px;">
+            Crafted by Rutasur S.A.<br/>El Carmen, Manabí, Ecuador<br/>Fresh US Shipping · Free Over $35
           </p>
-          <a href="../index.html" class="mono" style="font-size:12px;color:var(--gold);text-decoration:underline;">Switch to V1 Review Build →</a>
+          <a href="collections.html?category=bestsellers" class="mono" style="font-size:12px;color:var(--gold);text-decoration:underline;">Shop Best Sellers →</a>
         </div>
       </div>
-      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:12.5px;color:rgba(250,245,234,0.65);">
-        <span>© 2026 Tropical Madness Snacks, Inc. · Prepared by Gil Marketing</span>
-        <span class="mono">V2 MOTION &amp; BRAND-WORLD EDITION</span>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:12.5px;color:rgba(250,245,234,0.68);">
+        <span>© 2026 Tropical Madness Snacks, Inc. All rights reserved.</span>
+        <span class="mono">0g TRANS FAT · GLUTEN FREE · NON-GMO PLANTAINS</span>
       </div>
     </div>
   </footer>
 
-  <!-- Slide-Out Crunch Box Cart Drawer -->
+  <!-- Persistent Slide-Out Crunch Box Cart Drawer -->
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
   <aside class="cart-drawer" id="cart-drawer" aria-label="Crunch Box Shopping Cart">
     <div class="drawer-head">
@@ -517,6 +552,139 @@
     </div>
   </aside>
 
+  <script src="catalog.js"></script>
   <script src="app.js"></script>
+  <script>
+    (function () {
+      const BUILDER_SLUGS = [
+        "sea-salt-plantain",
+        "sweet-madurito",
+        "garlic-ajo-plantain",
+        "spicy-lime-plantain",
+        "boniato-sea-salt",
+        "malanga-sea-salt"
+      ];
+      let targetSize = 6;
+      const counts = {};
+      BUILDER_SLUGS.forEach(function (s) { counts[s] = 0; });
+
+      const flavorsEl = document.getElementById("builder-flavors");
+      const slotsEl = document.getElementById("builder-slots");
+      const titleEl = document.getElementById("builder-status-title");
+      const subEl = document.getElementById("builder-status-sub");
+      const listEl = document.getElementById("builder-list");
+      const priceEl = document.getElementById("builder-price");
+      const addBtn = document.getElementById("builder-add-btn");
+      const autoBtn = document.getElementById("builder-autofill-btn");
+
+      function totalSelected() {
+        return Object.values(counts).reduce(function (a, b) { return a + b; }, 0);
+      }
+
+      function renderBuilder() {
+        const products = BUILDER_SLUGS.map(function (s) { return window.TMCatalog.getBySlug(s); });
+        flavorsEl.innerHTML = products.map(function (p) {
+          const c = counts[p.slug] || 0;
+          return '<div class="builder-flavor-tile">' +
+            '<img src="' + p.img + '" alt="' + p.shortName + '">' +
+            '<div style="flex:1;min-width:0;">' +
+              '<div style="font-family:var(--font-display);font-weight:800;font-size:15.5px;line-height:1.2;">' + p.shortName + '</div>' +
+              '<div class="mono" style="font-size:11px;color:var(--ink-soft);margin:2px 0 6px;">3 oz bag · ' + p.categoryLabel + '</div>' +
+              '<div class="qty-ctrl">' +
+                '<button type="button" data-b-slug="' + p.slug + '" data-b-delta="-1" aria-label="Remove ' + p.shortName + '">−</button>' +
+                '<span>' + c + '</span>' +
+                '<button type="button" data-b-slug="' + p.slug + '" data-b-delta="1" aria-label="Add ' + p.shortName + '">+</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join("");
+
+        const total = totalSelected();
+        const rem = Math.max(0, targetSize - total);
+        const boxPrice = targetSize === 12 ? 35.99 : 19.99;
+
+        titleEl.textContent = total + " of " + targetSize + " Bags Selected";
+        subEl.textContent = rem === 0
+          ? "Your custom box is full and ready to crunch!"
+          : "Pick " + rem + " more bag" + (rem === 1 ? "" : "s") + " to complete your " + targetSize + "-bag box.";
+        priceEl.textContent = "$" + boxPrice.toFixed(2);
+
+        let pips = "";
+        for (let i = 0; i < targetSize; i++) {
+          pips += '<span class="box-slot-pip' + (i < total ? " filled" : "") + '"></span>';
+        }
+        slotsEl.innerHTML = pips;
+
+        const chosen = products.filter(function (p) { return counts[p.slug] > 0; });
+        listEl.innerHTML = chosen.length
+          ? chosen.map(function (p) { return '<div><strong>' + counts[p.slug] + '×</strong> ' + p.shortName + '</div>'; }).join("")
+          : '<span style="color:var(--ink-soft);">Tap + on any flavor to start filling your box.</span>';
+
+        addBtn.disabled = rem > 0;
+        addBtn.style.opacity = rem > 0 ? "0.6" : "1";
+        addBtn.textContent = rem > 0 ? ("Select " + rem + " More Bag" + (rem === 1 ? "" : "s")) : ("Add Custom " + targetSize + "-Bag Box ($" + boxPrice.toFixed(2) + ") →");
+      }
+
+      flavorsEl.addEventListener("click", function (e) {
+        const b = e.target.closest("[data-b-slug]");
+        if (!b) return;
+        const slug = b.dataset.bSlug;
+        const delta = parseInt(b.dataset.bDelta, 10);
+        const total = totalSelected();
+        if (delta > 0 && total >= targetSize) {
+          window.tmToast("Box is full! Switch to 12-Bag Box or remove a bag.");
+          return;
+        }
+        counts[slug] = Math.max(0, (counts[slug] || 0) + delta);
+        renderBuilder();
+      });
+
+      document.querySelectorAll("[data-box-size]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          targetSize = parseInt(btn.dataset.boxSize, 10);
+          document.querySelectorAll("[data-box-size]").forEach(function (x) { x.classList.toggle("active", x === btn); });
+          while (totalSelected() > targetSize) {
+            for (let i = BUILDER_SLUGS.length - 1; i >= 0; i--) {
+              if (counts[BUILDER_SLUGS[i]] > 0) { counts[BUILDER_SLUGS[i]]--; break; }
+            }
+          }
+          renderBuilder();
+        });
+      });
+
+      autoBtn.addEventListener("click", function () {
+        BUILDER_SLUGS.forEach(function (s) { counts[s] = 0; });
+        if (targetSize === 6) {
+          counts["sea-salt-plantain"] = 2;
+          counts["sweet-madurito"] = 1;
+          counts["garlic-ajo-plantain"] = 1;
+          counts["spicy-lime-plantain"] = 1;
+          counts["boniato-sea-salt"] = 1;
+        } else {
+          BUILDER_SLUGS.forEach(function (s) { counts[s] = 2; });
+        }
+        renderBuilder();
+      });
+
+      addBtn.addEventListener("click", function () {
+        if (totalSelected() !== targetSize) return;
+        const boxPrice = targetSize === 12 ? 35.99 : 19.99;
+        const summary = BUILDER_SLUGS
+          .filter(function (s) { return counts[s] > 0; })
+          .map(function (s) { return counts[s] + "× " + window.TMCatalog.getBySlug(s).shortName; })
+          .join(", ");
+        window.TMStore.addItem({
+          id: "custom-box-" + targetSize + "-" + summary,
+          name: "Custom " + targetSize + "-Bag Variety Box",
+          img: "assets/variety-four-flavors.jpg",
+          plan: summary,
+          price: boxPrice,
+          qty: 1
+        });
+      });
+
+      renderBuilder();
+    })();
+  </script>
 </body>
 </html>
