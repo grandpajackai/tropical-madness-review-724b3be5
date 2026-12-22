@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tropical Madness — Ecuadorian Kettle-Cooked Plantain &amp; Root Chips</title>
+  <meta name="description" content="Family-owned Ecuadorian plantain, boniato, and malanga chips. Kettle-cooked in small batches with clean ingredients." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231F5C3B'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23E8A825' font-family='Georgia,serif'%3ET%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="tm-announce">
+    Free U.S. Shipping on Orders $45+ &nbsp;·&nbsp; <strong>Subscribe &amp; Save 15%</strong> on Every Box
+  </div>
+  <header class="tm-header">
+    <div class="tm-wrap tm-header-inner">
+      <a href="index.html" class="tm-brand" aria-label="Tropical Madness Home">
+        <img src="assets/tm-logo-transparent.png" alt="Tropical Madness" />
+      </a>
+      <nav class="tm-nav" aria-label="Main navigation">
+        <a href="collections.html" class="">Shop All</a>
+        <a href="collections.html?category=plantain" class="">Plantain Chips</a>
+        <a href="collections.html?category=root" class="">Root Chips</a>
+        <a href="collections.html?category=variety" class="">Variety Packs</a>
+        <a href="story.html" class="">Our Story</a>
+      </nav>
+      <div class="tm-header-actions">
+        <button type="button" class="tm-cart-btn" data-open-cart>
+          <span>Cart</span>
+          <span class="tm-cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" class="tm-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+    <nav class="tm-mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+      <a href="collections.html">Shop All</a>
+      <a href="collections.html?category=plantain">Plantain Chips</a>
+      <a href="collections.html?category=root">Root Chips</a>
+      <a href="collections.html?category=variety">Variety Packs</a>
+      <a href="story.html">Our Story</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INTERACTIVE 3D HERO + SCROLL-DIRECTED 3-BEAT STORY -->
+    <section class="tm-hero-story" id="hero-scroll-track">
+      <div class="tm-hero-sticky">
+        <div class="tm-hero-copy">
+          <p class="tm-eyebrow tm-eyebrow-light" id="hero-eyebrow">Single-Origin Ecuadorian Kettle Crunch</p>
+          <h1 class="tm-hero-title" id="hero-title">Harvested in Ecuador.<br />Cracked open fresh.</h1>
+          <p class="tm-hero-sub" id="hero-sub">Family-grown green plantains, sweet maduritos, and heritage boniato &amp; malanga roots — thick-cut and kettle-cooked in small batches.</p>
+
+          <p class="tm-flavor-bar-label">Select a Flavor to Inspect in 3D</p>
+          <div class="tm-flavor-selector" id="hero-flavor-selector" role="tablist" aria-label="Choose flavor">
+            <button type="button" class="tm-flavor-tab active" data-hero-flavor="sea-salt-plantain">
+              <span class="tm-flavor-swatch" style="background:#F2C32C;"></span>Sea Salt
+            </button>
+            <button type="button" class="tm-flavor-tab" data-hero-flavor="sweet-madurito">
+              <span class="tm-flavor-swatch" style="background:#F29C1F;"></span>Sweet Madurito
+            </button>
+            <button type="button" class="tm-flavor-tab" data-hero-flavor="garlic-ajo-plantain">
+              <span class="tm-flavor-swatch" style="background:#6F2896;"></span>Garlic (Ajo)
+            </button>
+            <button type="button" class="tm-flavor-tab" data-hero-flavor="spicy-lime-plantain">
+              <span class="tm-flavor-swatch" style="background:#D92B2B;"></span>Spicy Lime
+            </button>
+            <button type="button" class="tm-flavor-tab" data-hero-flavor="boniato-sea-salt">
+              <span class="tm-flavor-swatch" style="background:#B54A2E;"></span>Boniato Root
+            </button>
+            <button type="button" class="tm-flavor-tab" data-hero-flavor="malanga-sea-salt">
+              <span class="tm-flavor-swatch" style="background:#245C3E;"></span>Malanga Root
+            </button>
+          </div>
+
+          <div class="tm-hero-actions">
+            <button type="button" class="tm-crack-btn" id="hero-crack-btn">
+              <svg class="tm-crack-ring" viewBox="0 0 22 22" aria-hidden="true">
+                <circle class="ring-bg" cx="11" cy="11" r="9"></circle>
+                <circle class="ring-fg" id="crack-ring-fg" cx="11" cy="11" r="9"></circle>
+              </svg>
+              <span id="hero-crack-label">Hold or Click to Crack Open</span>
+            </button>
+            <a href="product.html?slug=sea-salt-plantain" class="tm-btn tm-btn-outline-light" id="hero-shop-link">Shop Sea Salt &rarr;</a>
+            <button type="button" class="tm-sound-btn" id="hero-sound-btn" aria-pressed="true">Sound: On</button>
+          </div>
+
+          <div class="tm-beat-strip" aria-label="Story scroll progress">
+            <div class="tm-beat-item active" data-beat="0"><strong>01 / HARVEST</strong>Single-Origin Groves</div>
+            <div class="tm-beat-item" data-beat="1"><strong>02 / KETTLE</strong>Small-Batch Crunch</div>
+            <div class="tm-beat-item" data-beat="2"><strong>03 / PANTRY</strong>Build Your Box</div>
+          </div>
+        </div>
+
+        <div class="tm-hero-stage">
+          <div class="tm-canvas-wrap" id="hero-3d-canvas"></div>
+          <div class="tm-webgl-fallback" id="hero-3d-fallback" hidden>
+            <img src="assets/hero-crunch-spread.jpg" alt="Tropical Madness Ecuadorian Plantain Chips" />
+          </div>
+          <div class="tm-callout" id="tm-callout-0"><span class="tm-co-title"></span><span class="tm-co-sub"></span></div>
+          <div class="tm-callout" id="tm-callout-1"><span class="tm-co-title"></span><span class="tm-co-sub"></span></div>
+          <div class="tm-callout" id="tm-callout-2"><span class="tm-co-title"></span><span class="tm-co-sub"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORIGIN TRUST STRIP -->
+    <section class="tm-origin-strip">
+      <div class="tm-wrap tm-origin-grid">
+        <div class="tm-origin-cell">
+          <strong>Family-Owned in Ecuador</strong>
+          <span>Grown, sliced, and kettle-cooked at our own facility</span>
+        </div>
+        <div class="tm-origin-cell">
+          <strong>3 Simple Ingredients</strong>
+          <span>Real fruit or root, non-hydrogenated oil, flaky sea salt</span>
+        </div>
+        <div class="tm-origin-cell">
+          <strong>Zero Preservatives</strong>
+          <span>Naturally gluten-free, vegan, and Non-GMO</span>
+        </div>
+        <div class="tm-origin-cell">
+          <strong>Ships Fresh Nationwide</strong>
+          <span>Free U.S. shipping on orders $45 and up</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS & FULL FLAVOR LINEUP -->
+    <section class="tm-section">
+      <div class="tm-wrap">
+        <div class="tm-section-head">
+          <div>
+            <p class="tm-eyebrow">Shop The Pantry</p>
+            <h2 class="tm-h2">Best Sellers &amp; Signature Flavors</h2>
+            <p class="tm-lead">Thick-cut Ecuadorian plantain chips, heritage boniato &amp; malanga roots, and countertop 26 oz Mega Jars.</p>
+          </div>
+          <a href="collections.html" class="tm-btn tm-btn-outline">View All 10 Products &rarr;</a>
+        </div>
+        <div class="tm-product-grid" id="home-bestsellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE BUILD YOUR VARIETY BOX -->
+    <section class="tm-section tm-section-warm" id="build-box">
+      <div class="tm-wrap">
+        <div class="tm-section-head">
+          <div>
+            <p class="tm-eyebrow">Custom Pantry Box</p>
+            <h2 class="tm-h2">Build Your Variety Box</h2>
+            <p class="tm-lead">Mix and match across all six plantain and heritage root flavors. Fill 6 or 12 bags and save up to 15%.</p>
+          </div>
+          <div class="tm-builder-sizes" role="group" aria-label="Choose box size">
+            <button type="button" class="tm-size-btn active" data-box-size="6">6-Bag Box · $20.00</button>
+            <button type="button" class="tm-size-btn" data-box-size="12">12-Bag Box · $36.00 (Save 14%)</button>
+          </div>
+        </div>
+
+        <div class="tm-builder-grid">
+          <div class="tm-builder-flavors" id="builder-flavors-list"></div>
+
+          <aside class="tm-builder-summary">
+            <p class="tm-eyebrow">Your Custom Mix</p>
+            <h3 class="tm-h2" style="font-size:26px;"><span id="builder-filled-count">0</span> / <span id="builder-target-count">6</span> Bags Selected</h3>
+            <div class="tm-slot-bar" id="builder-slot-bar"></div>
+            <ul class="tm-summary-list" id="builder-summary-list"></ul>
+            <div class="tm-foot-row" style="margin-bottom:14px;">
+              <span>Custom Box Total</span>
+              <strong id="builder-total-price">$20.00</strong>
+            </div>
+            <button type="button" class="tm-btn tm-btn-primary tm-btn-block" id="builder-add-btn" disabled>Select 6 More Bags</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FROM ECUADOR TO YOUR PANTRY -->
+    <section class="tm-section">
+      <div class="tm-wrap tm-editorial-split">
+        <div class="tm-editorial-photo">
+          <img src="assets/ecuador-origin-farm.jpg" alt="Coastal Ecuadorian plantain groves at sunrise" />
+        </div>
+        <div>
+          <p class="tm-eyebrow">Our Heritage</p>
+          <h2 class="tm-h2">From our family's kettles in Ecuador straight to your kitchen counter.</h2>
+          <p class="tm-lead" style="max-width:none;">Most snack brands buy mystery chips from third-party co-packers. Our family owns the kettles in Ecuador — partnering directly with coastal growers so every plantain, boniato, and malanga root is sliced and cooked at peak freshness.</p>
+          <div class="tm-stats-row">
+            <div class="tm-stat"><strong>48 hrs</strong><span>Harvest to kettle window</span></div>
+            <div class="tm-stat"><strong>100%</strong><span>Family-owned craft</span></div>
+            <div class="tm-stat"><strong>0g</strong><span>Artificial preservatives</span></div>
+          </div>
+          <a href="story.html" class="tm-btn tm-btn-outline">Read Our Story &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED CUSTOMER REVIEWS -->
+    <section class="tm-section tm-section-warm">
+      <div class="tm-wrap">
+        <div class="tm-section-head">
+          <div>
+            <p class="tm-eyebrow">4.9 / 5 Average Rating</p>
+            <h2 class="tm-h2">Loved by families, hosts &amp; snack purists.</h2>
+          </div>
+          <a href="collections.html?category=variety" class="tm-btn tm-btn-primary">Shop Variety Packs</a>
+        </div>
+        <div class="tm-review-grid">
+          <article class="tm-review-card">
+            <div>
+              <div class="tm-stars">&starf;&starf;&starf;&starf;&starf;</div>
+              <p class="tm-review-quote">"Not greasy, thick-cut crunch, and the sea salt level is spot on. My family cleared two bags before dinner even hit the table."</p>
+            </div>
+            <span class="tm-review-author">Camila R. · Miami, FL · Verified Buyer</span>
+          </article>
+          <article class="tm-review-card">
+            <div>
+              <div class="tm-stars">&starf;&starf;&starf;&starf;&starf;</div>
+              <p class="tm-review-quote">"The Sweet Madurito has zero added sugar and somehow tastes like caramelized heaven with afternoon espresso. Permanent pantry staple."</p>
+            </div>
+            <span class="tm-review-author">Elena V. · Tampa, FL · Verified Subscriber</span>
+          </article>
+          <article class="tm-review-card">
+            <div>
+              <div class="tm-stars">&starf;&starf;&starf;&starf;&starf;</div>
+              <p class="tm-review-quote">"Ordered the 26 oz Mega Jar Twin-Pack for a Sunday watch party with chunky guac. Every single guest asked where we bought them."</p>
+            </div>
+            <span class="tm-review-author">Carlos D. · Fort Lauderdale, FL · Verified Buyer</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="tm-club">
+    <div class="tm-wrap tm-club-inner">
+      <div>
+        <p class="tm-eyebrow tm-eyebrow-light">Pantry Club</p>
+        <h2 class="tm-h2" style="color:var(--cream);">Get 10% off your first box — plus early access to small-batch drops.</h2>
+      </div>
+      <form class="tm-club-form" data-newsletter-form>
+        <input type="email" required placeholder="Enter your email address" aria-label="Email address" />
+        <button type="submit" class="tm-btn tm-btn-gold">Join Club</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="tm-footer">
+    <div class="tm-wrap">
+      <div class="tm-footer-grid">
+        <div>
+          <img src="assets/tm-logo-transparent.png" alt="Tropical Madness" style="height:46px;margin-bottom:14px;" />
+          <p style="margin:0;max-width:300px;">Family-owned Ecuadorian plantain, boniato, and malanga chips — harvested at peak maturity and kettle-cooked in small batches.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="collections.html">Shop All</a></li>
+            <li><a href="collections.html?category=plantain">Plantain Chips</a></li>
+            <li><a href="collections.html?category=root">Heritage Root Chips</a></li>
+            <li><a href="collections.html?category=variety">Variety Packs &amp; Mega Jars</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Favorites</h4>
+          <ul>
+            <li><a href="product.html?slug=sea-salt-plantain">Sea Salt (Saladito)</a></li>
+            <li><a href="product.html?slug=sweet-madurito">Sweet Madurito</a></li>
+            <li><a href="product.html?slug=spicy-lime-plantain">Spicy Lime</a></li>
+            <li><a href="product.html?slug=mega-jar-twin-pack">26 oz Mega Jar Twin-Pack</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our Family</h4>
+          <ul>
+            <li><a href="story.html">From Ecuador to Your Pantry</a></li>
+            <li><a href="index.html#build-box">Build Your Variety Box</a></li>
+            <li><a href="mailto:hello@tropicalmadness.com">hello@tropicalmadness.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="tm-footer-bottom">
+        <span>&copy; 2026 Tropical Madness. Family-Owned &amp; Crafted in Ecuador.</span>
+        <span>Gluten-Free · Non-GMO · Vegan · Zero Preservatives</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="catalog.js"></script>
+  <script src="cart.js"></script>
+  <script type="module">
+    import { mountHero3D } from "./pouch3d.js";
+
+    const BEAT_COPY = [
+      {
+        eyebrow: "Single-Origin Ecuadorian Kettle Crunch",
+        title: "Harvested in Ecuador.<br />Cracked open fresh.",
+        sub: "Family-grown green plantains, sweet maduritos, and heritage boniato & malanga roots — thick-cut and kettle-cooked in small batches."
+      },
+      {
+        eyebrow: "02 · Small-Batch Kettle Craft",
+        title: "Thick-cut ridges.<br />Unmistakable snap.",
+        sub: "Cooked in non-hydrogenated oil within 48 hours of harvest so every medallion holds up to chunky guacamole, ceviche, and late-night snacking."
+      },
+      {
+        eyebrow: "03 · Stock Your Pantry",
+        title: "Six heritage flavors.<br />One custom box.",
+        sub: "Pair classic Sea Salt with naturally sweet Madurito, roasted Garlic (Ajo), Spicy Lime, and our Ecuadorian Boniato & Malanga roots."
+      }
+    ];
+
+    const heroEyebrow = document.getElementById("hero-eyebrow");
+    const heroTitle = document.getElementById("hero-title");
+    const heroSub = document.getElementById("hero-sub");
+    const shopLink = document.getElementById("hero-shop-link");
+    const crackBtn = document.getElementById("hero-crack-btn");
+    const crackLabel = document.getElementById("hero-crack-label");
+    const ringFg = document.getElementById("crack-ring-fg");
+    const soundBtn = document.getElementById("hero-sound-btn");
+
+    const hero = await mountHero3D({
+      canvasWrapId: "hero-3d-canvas",
+      fallbackId: "hero-3d-fallback",
+      scrollTrackId: "hero-scroll-track",
+      onFlavorChange: (prod) => {
+        shopLink.href = "product.html?slug=" + encodeURIComponent(prod.slug);
+        shopLink.innerHTML = "Shop " + prod.shortName + " &rarr;";
+      },
+      onOpenChange: (open) => {
+        crackBtn.classList.toggle("is-open", open);
+        crackLabel.textContent = open ? "Seal It Back" : "Hold or Click to Crack Open";
+        ringFg.style.strokeDashoffset = open ? "0" : "56.55";
+      },
+      onBeatChange: (beat) => {
+        const c = BEAT_COPY[beat] || BEAT_COPY[0];
+        heroEyebrow.textContent = c.eyebrow;
+        heroTitle.innerHTML = c.title;
+        heroSub.textContent = c.sub;
+        document.querySelectorAll("[data-beat]").forEach((el) => {
+          el.classList.toggle("active", Number(el.dataset.beat) === beat);
+        });
+      }
+    });
+
+    document.querySelectorAll("[data-hero-flavor]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-hero-flavor]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        if (hero) hero.setFlavor(btn.dataset.heroFlavor);
+      });
+    });
+
+    let holdRaf = null;
+    let holdTriggered = false;
+    const HOLD_MS = 420;
+
+    function cancelHold() {
+      if (holdRaf) cancelAnimationFrame(holdRaf);
+      holdRaf = null;
+      if (hero && !hero.isOpen()) {
+        ringFg.style.strokeDashoffset = "56.55";
+      }
+    }
+
+    crackBtn.addEventListener("pointerdown", () => {
+      if (!hero) return;
+      if (hero.isOpen()) return;
+      holdTriggered = false;
+      const start = performance.now();
+      function step(now) {
+        const pct = Math.min(1, (now - start) / HOLD_MS);
+        ringFg.style.strokeDashoffset = String(56.55 * (1 - pct));
+        if (pct >= 1) {
+          holdTriggered = true;
+          hero.setOpenState(true, true);
+          holdRaf = null;
+          return;
+        }
+        holdRaf = requestAnimationFrame(step);
+      }
+      holdRaf = requestAnimationFrame(step);
+    });
+    crackBtn.addEventListener("pointerup", cancelHold);
+    crackBtn.addEventListener("pointerleave", cancelHold);
+    crackBtn.addEventListener("click", () => {
+      if (!hero) return;
+      if (holdTriggered) {
+        holdTriggered = false;
+        return;
+      }
+      hero.toggleOpen();
+    });
+
+    soundBtn.addEventListener("click", () => {
+      if (!hero) return;
+      const on = hero.toggleSound();
+      soundBtn.textContent = on ? "Sound: On" : "Sound: Off";
+      soundBtn.setAttribute("aria-pressed", String(on));
+    });
+  </script>
+
+  <script>
+    (function () {
+      const grid = document.getElementById("home-bestsellers-grid");
+      const items = window.TM_CATALOG.slice(0, 8);
+      grid.innerHTML = items.map(function (p) {
+        return `
+          <article class="tm-card">
+            <a href="product.html?slug=${encodeURIComponent(p.slug)}" class="tm-card-media">
+              ${p.bestseller ? '<span class="tm-card-tag">Best Seller</span>' : ''}
+              <img src="${p.img}" alt="${p.name}" loading="lazy" />
+            </a>
+            <div class="tm-card-meta">
+              <span class="tm-card-cat">${p.categoryLabel}</span>
+              <span class="tm-card-rating">&starf; ${p.rating.toFixed(1)} (${p.reviewCount})</span>
+            </div>
+            <h3 class="tm-card-title"><a href="product.html?slug=${encodeURIComponent(p.slug)}">${p.name}</a></h3>
+            <p class="tm-card-desc">${p.tagline}</p>
+            <div class="tm-card-foot">
+              <div class="tm-price">$${p.basePrice.toFixed(2)}<small>${p.unitSize}</small></div>
+              <button type="button" class="tm-btn tm-btn-sm tm-btn-primary" data-quick-add="${p.slug}">+ Quick Add</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      const boxFlavors = window.TM_CATALOG.filter(function (p) {
+        return p.category === "plantain" || p.category === "root";
+      }).slice(0, 6);
+
+      let boxSize = 6;
+      const counts = {};
+      boxFlavors.forEach(function (f) { counts[f.slug] = 0; });
+      counts["sea-salt-plantain"] = 1;
+      counts["sweet-madurito"] = 1;
+
+      const listEl = document.getElementById("builder-flavors-list");
+      const slotBar = document.getElementById("builder-slot-bar");
+      const sumList = document.getElementById("builder-summary-list");
+      const filledEl = document.getElementById("builder-filled-count");
+      const targetEl = document.getElementById("builder-target-count");
+      const totalEl = document.getElementById("builder-total-price");
+      const addBtn = document.getElementById("builder-add-btn");
+
+      function renderBuilder() {
+        const totalSelected = Object.values(counts).reduce(function (s, n) { return s + n; }, 0);
+        const price = boxSize === 12 ? 36.00 : 20.00;
+        const remaining = Math.max(0, boxSize - totalSelected);
+
+        filledEl.textContent = String(totalSelected);
+        targetEl.textContent = String(boxSize);
+        totalEl.textContent = "$" + price.toFixed(2);
+
+        slotBar.style.gridTemplateColumns = "repeat(" + boxSize + ", 1fr)";
+        slotBar.innerHTML = Array.from({ length: boxSize }, function (_, idx) {
+          return '<div class="tm-slot-cell ' + (idx < totalSelected ? 'filled' : '') + '"></div>';
+        }).join("");
+
+        listEl.innerHTML = boxFlavors.map(function (f) {
+          const n = counts[f.slug] || 0;
+          return `
+            <div class="tm-bf-row">
+              <img src="${f.img}" alt="${f.shortName}" />
+              <div class="tm-bf-info">
+                <strong>${f.shortName}</strong>
+                <span>${f.categoryLabel} · 3 oz</span>
+              </div>
+              <div class="tm-qty-step">
+                <button type="button" data-bf-slug="${f.slug}" data-bf-delta="-1" aria-label="Remove ${f.shortName}">&minus;</button>
+                <span>${n}</span>
+                <button type="button" data-bf-slug="${f.slug}" data-bf-delta="1" aria-label="Add ${f.shortName}">+</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        const chosen = boxFlavors.filter(function (f) { return counts[f.slug] > 0; });
+        sumList.innerHTML = chosen.length
+          ? chosen.map(function (f) { return '<li><span>' + f.shortName + '</span><strong>&times;' + counts[f.slug] + '</strong></li>'; }).join("")
+          : '<li><span style="color:var(--ink-muted);">No bags chosen yet</span></li>';
+
+        if (remaining === 0) {
+          addBtn.disabled = false;
+          addBtn.textContent = "Add Custom " + boxSize + "-Bag Box — $" + price.toFixed(2);
+        } else {
+          addBtn.disabled = true;
+          addBtn.textContent = "Select " + remaining + " More Bag" + (remaining === 1 ? "" : "s");
+        }
+
+        listEl.querySelectorAll("[data-bf-slug]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const slug = btn.dataset.bfSlug;
+            const delta = Number(btn.dataset.bfDelta);
+            const curTotal = Object.values(counts).reduce(function (s, n) { return s + n; }, 0);
+            if (delta > 0 && curTotal >= boxSize) {
+              window.TM_CART.toast("Your " + boxSize + "-bag box is full — ready to add to cart!");
+              return;
+            }
+            counts[slug] = Math.max(0, (counts[slug] || 0) + delta);
+            renderBuilder();
+          });
+        });
+      }
+
+      document.querySelectorAll("[data-box-size]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          boxSize = Number(btn.dataset.boxSize);
+          document.querySelectorAll("[data-box-size]").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          let cur = Object.values(counts).reduce(function (s, n) { return s + n; }, 0);
+          if (cur > boxSize) {
+            boxFlavors.forEach(function (f) { counts[f.slug] = 0; });
+            counts["sea-salt-plantain"] = 2;
+            counts["sweet-madurito"] = 2;
+            counts["spicy-lime-plantain"] = 2;
+          }
+          renderBuilder();
+        });
+      });
+
+      addBtn.addEventListener("click", function () {
+        const price = boxSize === 12 ? 36.00 : 20.00;
+        const summary = boxFlavors
+          .filter(function (f) { return counts[f.slug] > 0; })
+          .map(function (f) { return counts[f.slug] + "× " + f.shortName; })
+          .join(", ");
+        window.TM_CART.addItem({
+          key: "custom-box-" + boxSize + "-" + summary,
+          slug: "four-flavor-variety-box",
+          name: "Custom " + boxSize + "-Bag Variety Box",
+          variant: summary,
+          sub: false,
+          unitPrice: price,
+          img: "assets/variety-four-flavors.jpg",
+          qty: 1
+        });
+      });
+
+      renderBuilder();
+    })();
+  </script>
+</body>
+</html>

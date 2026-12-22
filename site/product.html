@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product — Tropical Madness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231F5C3B'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23E8A825' font-family='Georgia,serif'%3ET%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="tm-announce">
+    Free U.S. Shipping on Orders $45+ &nbsp;·&nbsp; <strong>Subscribe &amp; Save 15%</strong> on Every Box
+  </div>
+  <header class="tm-header">
+    <div class="tm-wrap tm-header-inner">
+      <a href="index.html" class="tm-brand" aria-label="Tropical Madness Home">
+        <img src="assets/tm-logo-transparent.png" alt="Tropical Madness" />
+      </a>
+      <nav class="tm-nav" aria-label="Main navigation">
+        <a href="collections.html" class="">Shop All</a>
+        <a href="collections.html?category=plantain" class="">Plantain Chips</a>
+        <a href="collections.html?category=root" class="">Root Chips</a>
+        <a href="collections.html?category=variety" class="">Variety Packs</a>
+        <a href="story.html" class="">Our Story</a>
+      </nav>
+      <div class="tm-header-actions">
+        <button type="button" class="tm-cart-btn" data-open-cart>
+          <span>Cart</span>
+          <span class="tm-cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" class="tm-nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+    <nav class="tm-mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+      <a href="collections.html">Shop All</a>
+      <a href="collections.html?category=plantain">Plantain Chips</a>
+      <a href="collections.html?category=root">Root Chips</a>
+      <a href="collections.html?category=variety">Variety Packs</a>
+      <a href="story.html">Our Story</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="tm-wrap">
+      <nav class="tm-breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="collections.html">Shop</a>
+        <span>/</span>
+        <span id="pdp-crumb-name">Product</span>
+      </nav>
+
+      <section class="tm-pdp-grid">
+        <div class="tm-pdp-gallery">
+          <div class="tm-pdp-mode-bar">
+            <div class="tm-pdp-mode-tabs">
+              <button type="button" class="tm-pdp-mode-btn active" id="mode-photo-btn">Photos</button>
+              <button type="button" class="tm-pdp-mode-btn" id="mode-3d-btn">Interactive 3D Pouch</button>
+            </div>
+            <span class="tm-card-cat" id="pdp-sku-label" style="padding-right:14px;">TM-101</span>
+          </div>
+
+          <div class="tm-pdp-stage">
+            <img id="pdp-main-img" src="assets/hero-crunch-spread.jpg" alt="Tropical Madness product" />
+            <div class="tm-pdp-3d-wrap" id="pdp-3d-wrap" hidden>
+              <div id="pdp-3d-canvas" style="width:100%;height:100%;"></div>
+              <div class="tm-pdp-3d-controls">
+                <span class="tm-pdp-3d-hint">Drag to Rotate</span>
+                <button type="button" class="tm-btn tm-btn-sm tm-btn-gold" id="pdp-3d-crack">Crack Open Bag</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tm-pdp-thumbs" id="pdp-thumbs"></div>
+        </div>
+
+        <div>
+          <p class="tm-eyebrow" id="pdp-cat-label">Plantain Chips</p>
+          <h1 class="tm-h1" id="pdp-title" style="font-size:clamp(30px,3.2vw,44px);">Sea Salt Plantain Chips</h1>
+          <p style="margin:6px 0 0;font-size:14px;color:var(--ink-soft);">
+            <span style="color:var(--gold-deep);letter-spacing:2px;">&starf;&starf;&starf;&starf;&starf;</span>
+            <strong id="pdp-rating">4.9</strong> (<span id="pdp-reviews-count">318</span> verified reviews)
+          </p>
+
+          <p id="pdp-desc" style="margin:16px 0 0;color:var(--ink-soft);font-size:15.5px;"></p>
+
+          <div class="tm-pdp-notes" id="pdp-notes"></div>
+
+          <span class="tm-opt-label">Flavor</span>
+          <div class="tm-flavor-links" id="pdp-flavor-switcher"></div>
+
+          <span class="tm-opt-label">Pack Size</span>
+          <div class="tm-pack-grid" id="pdp-pack-grid"></div>
+
+          <span class="tm-opt-label">Purchase Frequency</span>
+          <div class="tm-purchase-toggle">
+            <button type="button" class="tm-purchase-opt" id="opt-onetime">
+              <div>
+                <strong>One-Time Purchase</strong>
+                <small>Standard single order</small>
+              </div>
+              <strong class="tm-price" id="price-onetime">$21.00</strong>
+            </button>
+            <button type="button" class="tm-purchase-opt active" id="opt-sub">
+              <div>
+                <strong>Subscribe &amp; Save 15%</strong>
+                <small>Delivered monthly · Skip or cancel anytime</small>
+              </div>
+              <strong class="tm-price" id="price-sub">$17.85</strong>
+            </button>
+          </div>
+
+          <div class="tm-pdp-buy-row">
+            <div class="tm-qty-step">
+              <button type="button" id="pdp-qty-dec" aria-label="Decrease quantity">&minus;</button>
+              <span id="pdp-qty-val">1</span>
+              <button type="button" id="pdp-qty-inc" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="tm-btn tm-btn-primary" id="pdp-add-btn" style="flex:1;">
+              Add to Cart — <span id="pdp-btn-price">$17.85</span>
+            </button>
+          </div>
+
+          <div class="tm-guarantees">
+            <span>Free U.S. Shipping $45+</span>
+            <span>·</span>
+            <span>30-Day Freshness Guarantee</span>
+            <span>·</span>
+            <span>Ships in 24–48 hrs</span>
+          </div>
+
+          <div class="tm-accordion">
+            <details open>
+              <summary>Ingredients &amp; Nutrition Facts</summary>
+              <div class="tm-acc-body">
+                <p style="margin:0 0 10px;"><strong>Ingredients:</strong> <span id="pdp-ingredients"></span></p>
+                <p style="margin:0;font-size:12.5px;color:var(--ink-muted);">Serving Size: <span id="pdp-serving"></span></p>
+                <div class="tm-nutr-grid" id="pdp-nutr-grid"></div>
+              </div>
+            </details>
+            <details>
+              <summary>Origin &amp; Kettle Craft</summary>
+              <div class="tm-acc-body">
+                <p id="pdp-origin" style="margin:0 0 10px;"></p>
+                <p style="margin:0;"><strong>Best Paired With:</strong> <span id="pdp-pairings"></span></p>
+              </div>
+            </details>
+            <details>
+              <summary>Shipping &amp; Freshness</summary>
+              <div class="tm-acc-body">
+                <p style="margin:0;">Orders ship within 1–2 business days from our U.S. fulfillment center. Free shipping on orders $45+. Every bag is nitrogen-flushed at our Ecuadorian facility for day-one kettle crunch.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="tm-section tm-section-warm">
+      <div class="tm-wrap">
+        <div class="tm-section-head">
+          <div>
+            <p class="tm-eyebrow">Verified Reviews</p>
+            <h2 class="tm-h2">What Snackers Say</h2>
+          </div>
+        </div>
+        <div class="tm-review-grid" id="pdp-reviews-grid"></div>
+      </div>
+    </section>
+
+    <section class="tm-section">
+      <div class="tm-wrap">
+        <div class="tm-section-head">
+          <div>
+            <p class="tm-eyebrow">Pair It With</p>
+            <h2 class="tm-h2">Complete Your Pantry</h2>
+          </div>
+          <a href="collections.html" class="tm-btn tm-btn-outline">Shop All &rarr;</a>
+        </div>
+        <div class="tm-product-grid" id="pdp-related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="tm-club">
+    <div class="tm-wrap tm-club-inner">
+      <div>
+        <p class="tm-eyebrow tm-eyebrow-light">Pantry Club</p>
+        <h2 class="tm-h2" style="color:var(--cream);">Get 10% off your first box — plus early access to small-batch drops.</h2>
+      </div>
+      <form class="tm-club-form" data-newsletter-form>
+        <input type="email" required placeholder="Enter your email address" aria-label="Email address" />
+        <button type="submit" class="tm-btn tm-btn-gold">Join Club</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="tm-footer">
+    <div class="tm-wrap">
+      <div class="tm-footer-grid">
+        <div>
+          <img src="assets/tm-logo-transparent.png" alt="Tropical Madness" style="height:46px;margin-bottom:14px;" />
+          <p style="margin:0;max-width:300px;">Family-owned Ecuadorian plantain, boniato, and malanga chips — harvested at peak maturity and kettle-cooked in small batches.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="collections.html">Shop All</a></li>
+            <li><a href="collections.html?category=plantain">Plantain Chips</a></li>
+            <li><a href="collections.html?category=root">Heritage Root Chips</a></li>
+            <li><a href="collections.html?category=variety">Variety Packs &amp; Mega Jars</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Favorites</h4>
+          <ul>
+            <li><a href="product.html?slug=sea-salt-plantain">Sea Salt (Saladito)</a></li>
+            <li><a href="product.html?slug=sweet-madurito">Sweet Madurito</a></li>
+            <li><a href="product.html?slug=spicy-lime-plantain">Spicy Lime</a></li>
+            <li><a href="product.html?slug=mega-jar-twin-pack">26 oz Mega Jar Twin-Pack</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our Family</h4>
+          <ul>
+            <li><a href="story.html">From Ecuador to Your Pantry</a></li>
+            <li><a href="index.html#build-box">Build Your Variety Box</a></li>
+            <li><a href="mailto:hello@tropicalmadness.com">hello@tropicalmadness.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="tm-footer-bottom">
+        <span>&copy; 2026 Tropical Madness. Family-Owned &amp; Crafted in Ecuador.</span>
+        <span>Gluten-Free · Non-GMO · Vegan · Zero Preservatives</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="catalog.js"></script>
+  <script src="cart.js"></script>
+  <script type="module">
+    import { mountProductPouch3D } from "./pouch3d.js";
+
+    const params = new URLSearchParams(window.location.search);
+    let product = window.TM_GET_PRODUCT(params.get("slug") || "sea-salt-plantain");
+    let packIdx = 0;
+    let isSub = true;
+    let qty = 1;
+    let viewer3D = null;
+
+    const mainImg = document.getElementById("pdp-main-img");
+    const wrap3D = document.getElementById("pdp-3d-wrap");
+    const canvas3D = document.getElementById("pdp-3d-canvas");
+    const modePhotoBtn = document.getElementById("mode-photo-btn");
+    const mode3DBtn = document.getElementById("mode-3d-btn");
+    const crack3DBtn = document.getElementById("pdp-3d-crack");
+
+    function money(n) { return "$" + Number(n).toFixed(2); }
+
+    function currentUnitPrice() {
+      const base = product.packOptions[packIdx].price;
+      return isSub ? +(base * 0.85).toFixed(2) : base;
+    }
+
+    function updatePriceUI() {
+      const base = product.packOptions[packIdx].price;
+      const sub = +(base * 0.85).toFixed(2);
+      document.getElementById("price-onetime").textContent = money(base);
+      document.getElementById("price-sub").textContent = money(sub);
+      document.getElementById("opt-onetime").classList.toggle("active", !isSub);
+      document.getElementById("opt-sub").classList.toggle("active", isSub);
+      document.getElementById("pdp-qty-val").textContent = String(qty);
+      document.getElementById("pdp-btn-price").textContent = money(currentUnitPrice() * qty);
+    }
+
+    function renderProduct() {
+      document.title = product.name + " — Tropical Madness";
+      document.getElementById("pdp-crumb-name").textContent = product.shortName;
+      document.getElementById("pdp-sku-label").textContent = product.sku;
+      document.getElementById("pdp-cat-label").textContent = product.categoryLabel;
+      document.getElementById("pdp-title").textContent = product.name;
+      document.getElementById("pdp-rating").textContent = product.rating.toFixed(1);
+      document.getElementById("pdp-reviews-count").textContent = String(product.reviewCount);
+      document.getElementById("pdp-desc").textContent = product.description;
+      document.getElementById("pdp-ingredients").textContent = product.ingredients;
+      document.getElementById("pdp-serving").textContent = product.nutrition.serving;
+      document.getElementById("pdp-origin").textContent = product.originNote;
+      document.getElementById("pdp-pairings").textContent = product.pairings;
+
+      document.getElementById("pdp-notes").innerHTML = product.tastingNotes
+        .map((n) => "<span>" + n + "</span>").join("");
+
+      const n = product.nutrition;
+      document.getElementById("pdp-nutr-grid").innerHTML = [
+        ["Calories", n.calories],
+        ["Total Fat", n.fat],
+        ["Carbs", n.carbs],
+        ["Fiber", n.fiber],
+        ["Sugar", n.sugar],
+        ["Sodium", n.sodium],
+        ["Potassium", n.potassium],
+        ["Gluten", "0g (Free)"]
+      ].map(([k, v]) => '<div class="tm-nutr-cell"><strong>' + v + '</strong><span>' + k + '</span></div>').join("");
+
+      mainImg.src = product.img;
+      mainImg.alt = product.name;
+      const thumbsEl = document.getElementById("pdp-thumbs");
+      thumbsEl.innerHTML = product.gallery.map((src, i) =>
+        '<button type="button" class="tm-pdp-thumb ' + (i === 0 ? 'active' : '') + '" data-thumb-src="' + src + '"><img src="' + src + '" alt="' + product.name + ' view ' + (i + 1) + '" /></button>'
+      ).join("");
+      thumbsEl.querySelectorAll("[data-thumb-src]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          showPhotoMode();
+          mainImg.src = btn.dataset.thumbSrc;
+          thumbsEl.querySelectorAll(".tm-pdp-thumb").forEach((t) => t.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      const coreFlavors = window.TM_CATALOG.filter((p) => p.category === "plantain" || p.category === "root").slice(0, 6);
+      document.getElementById("pdp-flavor-switcher").innerHTML = coreFlavors.map((f) =>
+        '<a href="product.html?slug=' + encodeURIComponent(f.slug) + '" class="tm-flavor-link ' + (f.slug === product.slug ? 'active' : '') + '">' + f.shortName + '</a>'
+      ).join("");
+
+      const packGrid = document.getElementById("pdp-pack-grid");
+      packGrid.style.gridTemplateColumns = "repeat(" + product.packOptions.length + ", minmax(0, 1fr))";
+      packGrid.innerHTML = product.packOptions.map((opt, idx) =>
+        '<button type="button" class="tm-pack-opt ' + (idx === packIdx ? 'active' : '') + '" data-pack-idx="' + idx + '">' +
+        '<strong>' + opt.label.split(" (")[0] + '</strong>' +
+        '<span>' + opt.qtyText + ' · ' + money(opt.price) + '</span>' +
+        (opt.badge ? '<em>' + opt.badge + '</em>' : '') +
+        '</button>'
+      ).join("");
+      packGrid.querySelectorAll("[data-pack-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          packIdx = Number(btn.dataset.packIdx);
+          packGrid.querySelectorAll(".tm-pack-opt").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          updatePriceUI();
+        });
+      });
+
+      const revList = product.reviews.concat([
+        { author: "Hannah L.", location: "Nashville, TN", rating: 5, title: "Arrived super fresh", body: "Zero crushed chips at the bottom of the bag and genuine kettle texture." }
+      ]).slice(0, 3);
+      document.getElementById("pdp-reviews-grid").innerHTML = revList.map((r) => `
+        <article class="tm-review-card">
+          <div>
+            <div class="tm-stars">&starf;&starf;&starf;&starf;&starf;</div>
+            <p class="tm-review-quote">"${r.body}"</p>
+          </div>
+          <span class="tm-review-author">${r.author} · ${r.location} · Verified Buyer</span>
+        </article>
+      `).join("");
+
+      const related = window.TM_CATALOG.filter((p) => p.slug !== product.slug).slice(0, 4);
+      document.getElementById("pdp-related-grid").innerHTML = related.map((p) => `
+        <article class="tm-card">
+          <a href="product.html?slug=${encodeURIComponent(p.slug)}" class="tm-card-media">
+            <img src="${p.img}" alt="${p.name}" loading="lazy" />
+          </a>
+          <div class="tm-card-meta">
+            <span class="tm-card-cat">${p.categoryLabel}</span>
+            <span class="tm-card-rating">&starf; ${p.rating.toFixed(1)}</span>
+          </div>
+          <h3 class="tm-card-title"><a href="product.html?slug=${encodeURIComponent(p.slug)}">${p.name}</a></h3>
+          <div class="tm-card-foot">
+            <div class="tm-price">${money(p.basePrice)}<small>${p.unitSize}</small></div>
+            <button type="button" class="tm-btn tm-btn-sm tm-btn-primary" data-quick-add="${p.slug}">+ Add</button>
+          </div>
+        </article>
+      `).join("");
+
+      updatePriceUI();
+      if (viewer3D) viewer3D.setProduct(product);
+    }
+
+    function showPhotoMode() {
+      modePhotoBtn.classList.add("active");
+      mode3DBtn.classList.remove("active");
+      wrap3D.hidden = true;
+    }
+
+    async function show3DMode() {
+      mode3DBtn.classList.add("active");
+      modePhotoBtn.classList.remove("active");
+      wrap3D.hidden = false;
+      if (!viewer3D) {
+        viewer3D = await mountProductPouch3D(canvas3D, product);
+      } else {
+        viewer3D.resize();
+      }
+    }
+
+    modePhotoBtn.addEventListener("click", showPhotoMode);
+    mode3DBtn.addEventListener("click", show3DMode);
+    crack3DBtn.addEventListener("click", () => {
+      if (!viewer3D) return;
+      const open = viewer3D.toggleOpen();
+      crack3DBtn.textContent = open ? "Seal It Back" : "Crack Open Bag";
+    });
+
+    document.getElementById("opt-onetime").addEventListener("click", () => { isSub = false; updatePriceUI(); });
+    document.getElementById("opt-sub").addEventListener("click", () => { isSub = true; updatePriceUI(); });
+    document.getElementById("pdp-qty-dec").addEventListener("click", () => { qty = Math.max(1, qty - 1); updatePriceUI(); });
+    document.getElementById("pdp-qty-inc").addEventListener("click", () => { qty += 1; updatePriceUI(); });
+
+    document.getElementById("pdp-add-btn").addEventListener("click", () => {
+      const opt = product.packOptions[packIdx];
+      window.TM_CART.addItem({
+        slug: product.slug,
+        name: product.name,
+        variant: opt.label,
+        sub: isSub,
+        unitPrice: currentUnitPrice(),
+        img: product.img,
+        qty: qty
+      });
+    });
+
+    renderProduct();
+  </script>
+</body>
+</html>
